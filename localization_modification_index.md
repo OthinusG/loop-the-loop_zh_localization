@@ -16,5 +16,6 @@
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s30.txt` · 5 lines · Aligned (`绘里花`, `开`, `洋馆`) · Verified pending.
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s27.txt` · 51 lines · Aligned (`优姬`, `朱希`, `琉珂`, `杰伊`, `文`, `枫`, `绘里花`, `夏梨`, `开`, `拓都`, `冴木`, `家规`, `宅邸幽灵`) · Verified pending.
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s29.txt` · 19 lines · Aligned (`拓都`, `冴木`, `夏梨`, `开`, `绘里花`, `枫`, `洋馆`, `宅邸幽灵`, `遗恨`) · Verified pending.
+2026-12-28 · `01_官译未覆盖或需核对/yakata_s31.txt` · 17 lines · Aligned (`洋馆`, `拓都`, `圆町连续失踪事件`, `S区`, `冴木`, `蓝川拓都`, `饱食之馆`, `饱食之馆 episode.0`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
