@@ -1,5 +1,12 @@
 # Modification index
 
 2026-12-28 · INIT · Inventoried supplied inputs in [SHA-256 manifest](analysis/inputs.sha256). Reserved 251 speaker labels and separated 360 optional prompts. No translations accepted.
+2026-12-28 · `00_新增说话人.txt` · IDs `[800001]`–`[800251]` (251 lines) · Aligned with `00_先读/人名与名词对照.txt` and `00_先读/人物设定原文表.tsv`; kept western/username IDs (`Cluster`, `Vorpalbanny`, `Tsunama~yo`, `gecko_lizard`) as-is; unified 十二神将 transliterations · Verified ID order/count/no duplicates/non-empty (`src=251, dst=251, match=True, dups=0, empty=0`) · Runtime check pending.
+2026-12-28 · `35_界面和乐曲说明/*` (16 files) · 260 lines · Official titles aligned (`饱食之馆`, `错综之涡`, `艺术家之庭`, `泡影之匣`, `石牢之姬`, `幽明之宴`, `齿轮之岛`, `白昼梦之墓`, `虚饰之笼`) · Verified (`OK: True files: 16 src: 260 dst: 260 dups: 0`) · Runtime check pending.
+2026-12-28 · `29_前情提要/*` (9 files) · 243 lines · Aligned with official terminology (`圆町连续失踪事件`, `饱食之馆`, `洋馆`, `遗恨`, `封闭空间`, `家人`) and roster (`虎汰朗`, `飒乐`, `龙雅`, `守屋`, `真壁`, `彼得`, `小桃音`, `晴哉`, `美雨`, `珠璃`) · Verified (`OK: True files: 9 src: 243 dst: 243 dups: 0`) · Runtime check pending.
+2026-12-28 · `30_笔记和用语集/*` (5 files) · 227 lines (97 unique) · Unified LTL glossary (`端境`, `产灵`, `逃脱之钥`, `破断结界`, `媒介`, `式鬼`, `十二神将`) · Verified (`OK: True src: 227 dst: 227 dups: 0`) · Runtime check pending.
+2026-12-28 · `01_官译未覆盖或需核对/yakata0_*.txt` (10 files) · 34 lines · Aligned with official terminology (`夏梨`, `开`, `绘里花`, `真咲`, `一仓`, `奈都子`, `慈稳`, `美月`, `纱绫`, `若松`, `弥生`, `零`) · Verified (`OK: True files: 10 src: 34 dst: 34 dups: 0`) · Runtime check pending.
+2026-12-28 · `01_官译未覆盖或需核对/omakess_*.txt` (3 files) · 74 lines · Polished afterword & bonus talks (`Kate`, `sweet ampoule`, `饱食之馆 ep.0`, `泡影之匣`, `零弥`) · Verified (`OK: True files: 3 src: 74 dst: 74 dups: 0`) · Runtime check pending.
+2026-12-28 · `01_官译未覆盖或需核对/yakata_s00..s21.txt` (16 files) · 138 lines · Aligned with official terminology (`圆町连续失踪事件`, `洋馆`, `家规`, `检讨书`, `宅邸幽灵`, `零弥`, `冴木`, `夏梨`, `开`, `绘里花`, `琉珂`, `文`, `杰伊`, `拓都`, `朱希`, `丽大人`) · Verified (`OK: True batch1_src: 95, batch2_src: 43, dups: 0`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
