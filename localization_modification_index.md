@@ -10,5 +10,6 @@
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s00..s21.txt` (16 files) · 138 lines · Aligned with official terminology (`圆町连续失踪事件`, `洋馆`, `家规`, `检讨书`, `宅邸幽灵`, `零弥`, `冴木`, `夏梨`, `开`, `绘里花`, `琉珂`, `文`, `杰伊`, `拓都`, `朱希`, `丽大人`) · Verified (`OK: True batch1_src: 95, batch2_src: 43, dups: 0`) · Runtime check pending.
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s22.txt` · 2 lines · Aligned (`琉珂`, `杰伊`, `冴木`) · Verified pending.
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s23.txt` · 15 lines · Aligned (`冴木`, `拓都`, `文`, `朱希`, `夏梨`, `优姬`, `枫`) · Verified pending.
+2026-12-28 · `01_官译未覆盖或需核对/yakata_s24.txt` · 6 lines · Aligned (`朱希`, `冴木`, `拓都`, `枫`, `优姬`, `绘里花`, `开`, `夏梨`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
