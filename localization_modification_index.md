@@ -18,6 +18,7 @@
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s29.txt` · 19 lines · Aligned (`拓都`, `冴木`, `夏梨`, `开`, `绘里花`, `枫`, `洋馆`, `宅邸幽灵`, `遗恨`) · Verified pending.
 2026-12-28 · `01_官译未覆盖或需核对/yakata_s31.txt` · 17 lines · Aligned (`洋馆`, `拓都`, `圆町连续失踪事件`, `S区`, `冴木`, `蓝川拓都`, `饱食之馆`, `饱食之馆 episode.0`) · Verified (`FOLDER 01 OK: True files: 38 src: 379 dst: 379 dups: 0`) · Runtime check pending.
 2026-12-28 · `03_錯綜の渦/s24.txt` (pilot) · 77 lines · Aligned (`零弥`, `拓都`, `零`, `晶子`, `绘里花`, `克蕾雅`, `文`, `朱希`, `冴木`, `锐人`, `开`, `陆`, `染水`, `二之宫`, `枫`, `安孙子`, `蓝川`, `铁干`) · Verified (`OK: 03_錯綜の渦/s24.txt 77`) · Runtime check pending.
-2026-12-28 · `03_錯綜の渦/s00.txt` · 117 lines · Aligned (`零弥`, `绘里花`, `夏梨`, `优姬`, `织泽锐人`, `小锐`, `圆町连续失踪事件`, `冴木丽`, `洋馆`, `家族`) · Verified pending.
+2026-12-28 · `03_錯綜の渦/s00.txt` · 117 lines · Aligned (`零弥`, `绘里花`, `夏梨`, `优姬`, `织泽锐人`, `小锐`, `圆町连续失踪事件`, `冴木丽`, `洋馆`, `家族`) · Verified (`OK: 03_錯綜の渦/s00.txt 117`) · Runtime check pending.
+2026-12-28 · `03_錯綜の渦/s01.txt` · 159 lines · Aligned (`夏梨`, `优姬`, `锐人`, `绘里花`, `拓都`, `杰伊`, `文`, `枫`, `开`, `克蕾雅`, `吴石温子`, `下村`, `I.D.E.A.`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
