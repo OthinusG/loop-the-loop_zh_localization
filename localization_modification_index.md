@@ -122,5 +122,6 @@
 2026-12-29 · `06_泡影の匣/s20.txt` · 207 lines · Aligned (`拓都`, `红莲`, `二之宫铁干`, `二之宫枫`, `枫大小姐`, `铁干师父`, `冴木`, `蓝川`) · Verified (`OK: 06_泡影の匣/s20.txt 207`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s21.txt` · 158 lines · Aligned (`拓都`, `红莲`, `守屋`, `草野俊太郎`, `蓝川拓都`, `破断结界`, `LTL`, `久我家`, `噩梦之祭品`, `冴木`) · Verified (`OK: 06_泡影の匣/s21.txt 158`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s22.txt` · 157 lines · Aligned (`I.D.E.A.`, `冴木`, `拓都`, `红莲`, `守屋`, `陆`, `LTL`, `久我家`, `日菜子`, `卡琳`, `安孙子陆`, `下村伦彦`, `凛花`, `G 县`, `回生市`, `Lost`, `ひとみ`, `佳苗`, `涉`, `德夫`, `松本`, `宇野`, `广津`) · Verified (`OK: 06_泡影の匣/s22.txt 157`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s23.txt` · 200 lines · Aligned (`回生市`, `虎汰朗`, `龙雅`, `冴木丽`, `海野`, `陆`, `草野俊太郎`, `凛花`, `虎龙`, `飒乐`, `园山`, `骏`, `LTL`, `遥老师`, `笨蛋松`, `世田谷`, `仙台`) · Verified (`OK: 06_泡影の匣/s23.txt 200`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
