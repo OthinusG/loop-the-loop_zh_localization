@@ -132,5 +132,6 @@
 2026-12-29 · `06_泡影の匣/s30.txt` · 213 lines · Aligned (`回生市`, `飒乐`, `遥`, `人虎`, `虎汰朗`, `朝松`, `龙雅`, `Y 医院`, `LTL`, `下村`, `海野`, `I.D.E.A.`, `冴木`, `草野俊太郎`) · Verified (`OK: 06_泡影の匣/s30.txt 213`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s31.txt` · 96 lines · Aligned (`拓都`, `蓝川拓都`, `狩野朱希`, `朱希`, `佳苗`, `ひとみ`, `宝条`, `守屋`, `红莲`, `LTL`, `Lost`, `破断结界`, `久我家`, `冴木`, `Y 医院`) · Verified (`OK: 06_泡影の匣/s31.txt 96`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s32.txt` · 218 lines · Aligned (`虎汰朗`, `LTL`, `飒乐`, `龙雅`, `遥`, `海野`, `蓝川`, `拓都`, `守屋`, `朱希`, `人虎`, `美津子`, `史也`, `325`, `238`, `563`, `逃脱之钥`, `泡影之匣`) · Verified (`OK: 06_泡影の匣/s32.txt 218`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s33.txt` · 195 lines · Aligned (`虎汰朗`, `龙雅`, `下村`, `LTL`, `飒乐`, `遥`, `海野`, `拓都`, `红莲`, `Y 医院`, `冴木`, `守屋`, `佳苗`, `ひとみ`, `Lost`, `园山`, `美津子`, `向井`, `高田`, `冴木丽`, `骏`, `回实`, `凛花`, `五十岚`, `泉`, `草野俊太郎`, `I.D.E.A.`) · Verified (`OK: 06_泡影の匣/s33.txt 195`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
