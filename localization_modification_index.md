@@ -145,5 +145,6 @@
 2026-12-29 · `07_石牢の姫/s07.txt` · 221 lines · Aligned (`虎汰朗`, `龙雅`, `飒乐`, `凛花`, `晴哉`, `五十岚`, `中畑`, `骏`, `冴木`, `海野`, `LTL`, `I.D.E.A.`, `蒙德汉堡`, `守屋`, `久我家`, `破断结界`) · Verified (`OK: 07_石牢の姫/s07.txt 221`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s08.txt` · 186 lines · Aligned (`晴哉`, `守屋`, `五十岚`, `久我家`, `虎汰朗`, `龙雅`, `骏`, `破断结界`, `草野俊太郎`, `美羽`, `T 县`, `拓都`, `LTL`, `飒乐`, `凛花`, `美津子`, `守屋林`, `主人`, `匣`, `海野`, `冴木丽`, `蓝川拓都`, `Lost`) · Verified (`OK: 07_石牢の姫/s08.txt 186`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s09.txt` · 212 lines · Aligned (`回生市`, `冴木`, `拓都`, `红莲`, `凛花`, `松本`, `久我守屋`, `守屋`, `久我家`, `圆町`, `馆`, `朝户家`, `LTL`, `下村`, `陆`, `朝户珠璃`, `珠璃`, `草野`, `蓝川`, `丽大人`, `金山`, `藤堂`) · Verified (`OK: 07_石牢の姫/s09.txt 212`) · Runtime check pending.
+2026-12-29 · `07_石牢の姫/s10.txt` · 120 lines · Aligned (`虎汰朗`, `龙雅`, `冈本芽生`, `芽生`, `小梅`, `雪原智基`, `雪原`, `波奇`, `珠璃大人`, `珠璃`) · Verified (`OK: 07_石牢の姫/s10.txt 120`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
