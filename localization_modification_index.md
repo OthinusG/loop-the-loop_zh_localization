@@ -70,6 +70,7 @@
 2026-12-29 · `04_錯綜の渦ep.0/s10.txt` · 72 lines · Aligned (`零`, `冴木`, `陆`, `染水`, `零弥`, `锐人`, `LTL`, `优姬`, `拓都`, `朱希`, `狩野朱希`, `洋馆`, `艺术家之庭`, `错综之涡 episode.0`) · Verified (`FOLDER 04_錯綜の渦ep.0 OK: True files: 11 src: 1540 dst: 1540 dups: 0`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s00.txt` · 163 lines · Aligned (`夏梨`, `杰伊`, `文`, `荒川零弥`, `冴木丽`, `朱希`, `洋馆`, `狩野朱希`, `草野俊太郎`, `蓝川拓都`, `LTL`, `拓都`, `染水`, `零`, `安孙子陆`, `柴多千咲`, `绘里花`, `开`, `优姬`, `小锐`, `枫`, `克蕾雅`, `琉珂`, `丽大人`) · Verified (`OK: 05_藝術家の庭/s00.txt 163`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s01.txt` · 152 lines · Aligned (`藤崎`, `零弥`, `高崎`, `黑岩`, `二之宫枫`, `宝条昇`, `夏梨`, `枫`, `宝条翔`, `杰伊`, `染水澄流`, `下村`, `丽大人`, `安孙子`, `LTL`, `蓝川`, `翔`, `苏茜`, `文`, `冴木零`, `逃脱之钥`, `拓都`, `冴木`, `小文`) · Verified (`OK: 05_藝術家の庭/s01.txt 152`) · Runtime check pending.
-2026-12-29 · `05_藝術家の庭/s02.txt` · 173 lines · Aligned (`昇`, `枫`, `杰伊`, `夏梨`, `新鬼四谛`, `文`, `狩野`, `遗恨`, `LTL`, `噩梦之祭品`, `拓都`, `藤崎`, `朱希`, `洋馆`, `丽大人`, `冴木`, `狩野朱希`) · Verified pending.
+2026-12-29 · `05_藝術家の庭/s02.txt` · 173 lines · Aligned (`昇`, `枫`, `杰伊`, `夏梨`, `新鬼四谛`, `文`, `狩野`, `遗恨`, `LTL`, `噩梦之祭品`, `拓都`, `藤崎`, `朱希`, `洋馆`, `丽大人`, `冴木`, `狩野朱希`) · Verified (`OK: 05_藝術家の庭/s02.txt 173`) · Runtime check pending.
+2026-12-29 · `05_藝術家の庭/s03.txt` · 176 lines · Aligned (`文`, `杰伊`, `昇`, `枫`, `狩野`, `LTL`, `狩野朱希`, `洋馆`, `夏梨`, `丽大人`, `冴木丽`, `柴多千咲`, `拓都`, `蓝川拓都`, `琉珂`, `千咲`, `零`, `草野`, `帝宝艺术大学`, `杉山久作`, `金山`, `古池`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
