@@ -138,5 +138,6 @@
 2026-12-29 · `07_石牢の姫/s00.txt` · 212 lines · Aligned (`美羽`, `回实`, `虎汰朗`, `龙雅`, `Y 医院`, `骏`, `飒乐`, `凛花`, `遥`, `松本`, `五十岚`, `朝松`, `泉`, `冴木`, `山上鞠子`, `鞠子`, `弘兼晴哉`) · Verified (`OK: 07_石牢の姫/s00.txt 212`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s01.txt` · 118 lines · Aligned (`遥`, `飒乐`, `虎汰朗`, `Y 医院`, `LTL`, `凛花`, `龙雅`, `骏`, `L 组成员`, `园山`) · Verified (`OK: 07_石牢の姫/s01.txt 118`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s02.txt` · 220 lines · Aligned (`虎汰朗`, `龙雅`, `骏`, `飒乐`, `园山`, `遥`, `凛花`, `中畑`, `人虎`, `朝松`, `久我守屋`, `守屋`, `LTL`, `西村`, `草野`, `五十岚`, `海野`) · Verified (`OK: 07_石牢の姫/s02.txt 220`) · Runtime check pending.
+2026-12-29 · `07_石牢の姫/s03.txt` · 98 lines · Aligned (`冴木`, `N 县 Z 市`, `狩野朱希`, `朱希`, `下村`, `杉山教授`, `金山葵`, `金山`, `LTL`, `丽大人`, `海野`, `松本`, `拓都`) · Verified (`OK: 07_石牢の姫/s03.txt 98`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
