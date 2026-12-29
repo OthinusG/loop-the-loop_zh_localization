@@ -90,5 +90,6 @@
 2026-12-29 · `05_藝術家の庭/s19.txt` · 203 lines · Aligned (`二之宫枫`, `朱希`, `拓都`, `宝条昇`, `昇`, `狩野`, `逼和`, `嵩村琉珂`, `洋馆`, `枫`, `雫`, `绘里花`, `杉山`, `蓝川拓都`, `冴木丽`, `夏梨`, `安孙子陆`, `下村`, `船`, `LTL`) · Verified (`OK: 05_藝術家の庭/s19.txt 203`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s20.txt` · 326 lines · Aligned (`朱希`, `拓都`, `枫`, `昇`, `狩野`, `冴木`, `安孙子`, `陆`, `夏梨`, `千咲`, `丽大人`, `雫`, `杰伊`, `荒川零弥`, `零弥`, `绘里花`, `蓝川拓都`, `二之宫枫`, `安孙子陆`, `杉山`, `藤崎`, `下村`, `船`, `LTL`) · Verified (`OK: 05_藝術家の庭/s20.txt 326`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s21.txt` · 198 lines · Aligned (`拓都`, `枫`, `苦恼`, `优姬`, `文`, `朱希`, `狩野`, `雫`, `苏茜`, `零弥`, `洋馆`, `藤崎`, `夏梨`, `咲人`, `开`, `克蕾雅`, `下药的`, `瘤子小姐`, `LTL`) · Verified (`OK: 05_藝術家の庭/s21.txt 198`) · Runtime check pending.
+2026-12-29 · `05_藝術家の庭/s22.txt` · 245 lines · Aligned (`朱希`, `拓都`, `杰伊`, `雫`, `绘里花`, `开`, `昇`, `枫`, `狩野`, `夏梨`, `安孙子`, `冴木`, `零弥`, `蓝川`, `陆`, `二之宫`, `洋馆`, `LTL`, `四谛`, `千咲`, `丽大人`, `优姬`, `下村`, `染水`) · Verified (`OK: 05_藝術家の庭/s22.txt 245`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
