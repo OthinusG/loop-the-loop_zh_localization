@@ -32,6 +32,7 @@
 2026-12-29 · `03_錯綜の渦/s11.txt` · 141 lines · Aligned (`LTL`, `拓都`, `冴木`, `逃脱之钥`, `遗恨`, `绘里花`, `夏梨`, `陆`, `阿陆`, `杰伊`, `开`, `零`, `下村`, `染水`, `朱希`, `洋馆`) · Verified (`OK: 03_錯綜の渦/s11.txt 141`) · Runtime check pending.
 2026-12-29 · `03_錯綜の渦/s12.txt` · 210 lines · Aligned (`夏梨`, `杰伊`, `冴木`, `下村`, `拓都`, `LTL`, `家族`, `银盖子里规则`, `翔`, `千咲`, `洋馆`, `锐人`, `小锐`, `优姬`, `铁干`, `二之宫`, `宗孝`, `零弥`, `琉珂`, `开`, `克蕾雅`, `陆`, `染水`, `零`, `朱希`) · Verified (`OK: 03_錯綜の渦/s12.txt 210`) · Runtime check pending.
 2026-12-29 · `03_錯綜の渦/s13.txt` · 140 lines · Aligned (`染水`, `下村`, `拓都`, `冴木`, `陆`, `零`, `千咲`, `夏梨`, `优姬`, `绘里花`, `翔`, `克蕾雅`, `二之宫`, `文`, `朱希`, `LTL`, `开`, `锐人`, `洋馆`, `狩野`) · Verified (`OK: 03_錯綜の渦/s13.txt 140`) · Runtime check pending.
-2026-12-29 · `03_錯綜の渦/s14.txt` · 211 lines · Aligned (`冴木`, `陆`, `染水`, `拓都`, `下村`, `千咲`, `翔`, `宝条翔`, `二之宫`, `枫`, `克蕾雅`, `朱希`, `夏梨`, `优姬`, `文`, `绘里花`, `零`, `开`, `LTL`, `洋馆`, `琉珂`, `银盖子里规则`) · Verified pending.
+2026-12-29 · `03_錯綜の渦/s14.txt` · 211 lines · Aligned (`冴木`, `陆`, `染水`, `拓都`, `下村`, `千咲`, `翔`, `宝条翔`, `二之宫`, `枫`, `克蕾雅`, `朱希`, `夏梨`, `优姬`, `文`, `绘里花`, `零`, `开`, `LTL`, `洋馆`, `琉珂`, `银盖子里规则`) · Verified (`OK: 03_錯綜の渦/s14.txt 211`) · Runtime check pending.
+2026-12-29 · `03_錯綜の渦/s15.txt` · 214 lines · Aligned (`陆`, `冴木`, `下村`, `拓都`, `染水`, `绘里花`, `家族`, `千咲`, `安孙子`, `夏梨`, `柳本开`, `高崎次郎`, `织泽锐人`, `柴多千咲`, `优姬`, `零弥`, `文`, `晶子`, `枫`, `克蕾雅`, `二之宫`, `翔`, `宝条`, `铁干`, `LTL`, `洋馆`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
