@@ -128,5 +128,6 @@
 2026-12-29 · `06_泡影の匣/s26.txt` · 207 lines · Aligned (`回生市`, `凛花`, `拓都`, `冴木`, `红莲`, `西村`, `草野俊太郎`, `ひとみ`, `佳苗`, `Y 医院`, `向井友宏`, `高田宪助`, `LTL`) · Verified (`OK: 06_泡影の匣/s26.txt 207`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s27.txt` · 51 lines · Aligned (`冴木`, `守屋`, `Y 医院`, `回生市`, `LTL`, `虎汰朗`, `拓都`, `久我家`, `蓝川`) · Verified (`OK: 06_泡影の匣/s27.txt 51`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s28.txt` · 118 lines · Aligned (`虎汰朗`, `龙雅`, `海野`, `回生市`, `冴木`, `Y 医院`, `LTL`, `拓都`, `草野俊太郎`, `遥`, `守屋`) · Verified (`OK: 06_泡影の匣/s28.txt 118`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s29.txt` · 201 lines · Aligned (`拓都`, `红莲`, `LTL`, `冴木`, `蓝川`, `久我家`, `守屋`, `枫`, `暴走`, `美津子`, `绮堂美津子`, `史也`, `破断结界`, `238`, `325`) · Verified (`OK: 06_泡影の匣/s29.txt 201`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
