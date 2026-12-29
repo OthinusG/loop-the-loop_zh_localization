@@ -67,6 +67,7 @@
 2026-12-29 · `04_錯綜の渦ep.0/s07.txt` · 165 lines · Aligned (`下村伦彦`, `I.D.E.A.`, `下村`, `奈都子`, `织泽`, `冴木丽`, `优姬`, `柴多`, `零`, `染水`, `丽大人`, `圆町连续失踪事件`) · Verified (`OK: 04_錯綜の渦ep.0/s07.txt 165`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s08.txt` · 62 lines · Aligned (`冴木`, `柴多`, `优姬`, `明里`, `织泽`, `织泽优姬`, `锐人`) · Verified (`OK: 04_錯綜の渦ep.0/s08.txt 62`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s09.txt` · 178 lines · Aligned (`零`, `下村`, `陆`, `冴木`, `染水`, `狩野`, `朱希`, `杉山`, `锐人`, `夏梨`, `织泽`, `优姬`, `洋馆`, `LTL`, `织泽优姬`, `福本锐人`, `绘里花`, `千咲`, `奈都子`, `拓都`) · Verified (`OK: 04_錯綜の渦ep.0/s09.txt 178`) · Runtime check pending.
-2026-12-29 · `04_錯綜の渦ep.0/s10.txt` · 72 lines · Aligned (`零`, `冴木`, `陆`, `染水`, `零弥`, `锐人`, `LTL`, `优姬`, `拓都`, `朱希`, `狩野朱希`, `洋馆`, `艺术家之庭`, `错综之涡 episode.0`) · Verified pending.
+2026-12-29 · `04_錯綜の渦ep.0/s10.txt` · 72 lines · Aligned (`零`, `冴木`, `陆`, `染水`, `零弥`, `锐人`, `LTL`, `优姬`, `拓都`, `朱希`, `狩野朱希`, `洋馆`, `艺术家之庭`, `错综之涡 episode.0`) · Verified (`FOLDER 04_錯綜の渦ep.0 OK: True files: 11 src: 1540 dst: 1540 dups: 0`) · Runtime check pending.
+2026-12-29 · `05_藝術家の庭/s00.txt` · 163 lines · Aligned (`夏梨`, `杰伊`, `文`, `荒川零弥`, `冴木丽`, `朱希`, `洋馆`, `狩野朱希`, `草野俊太郎`, `蓝川拓都`, `LTL`, `拓都`, `染水`, `零`, `安孙子陆`, `柴多千咲`, `绘里花`, `开`, `优姬`, `小锐`, `枫`, `克蕾雅`, `琉珂`, `丽大人`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
