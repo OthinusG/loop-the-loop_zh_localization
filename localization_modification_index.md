@@ -106,5 +106,6 @@
 2026-12-29 · `06_泡影の匣/s04.txt` · 159 lines · Aligned (`飒乐`, `龙雅`, `虎汰朗`, `园山`, `LTL`, `骏`, `八云`, `遥`, `五十岚`) · Verified (`OK: 06_泡影の匣/s04.txt 159`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s05.txt` · 154 lines · Aligned (`虎汰朗`, `龙雅`, `骏`, `飒乐`, `LTL`, `园山`, `遥`, `泉君`, `朝松君`, `五十岚君`, `人虎朝松`, `回实`, `八云老师`) · Verified (`OK: 06_泡影の匣/s05.txt 154`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s06.txt` · 267 lines · Aligned (`虎汰朗`, `龙雅`, `飒乐`, `遥`, `骏`, `Y 医院`, `LTL`, `西村太一`, `东野弘行`, `噩梦之祭品`, `圆町连续失踪事件`, `冴木丽`, `草野俊太郎`, `I.D.E.A.`, `逃脱之钥`, `主人`, `园山`) · Verified (`OK: 06_泡影の匣/s06.txt 267`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s07.txt` · 360 lines · Aligned (`虎汰朗`, `龙雅`, `飒乐`, `遥`, `骏`, `东野`, `西村`, `LTL`, `噩梦之祭品`, `逃脱之钥`, `主人`, `松本凛花`, `模上德夫`, `樗泽涉`, `广津佳苗`, `宇野ひとみ`, `Y 医院`, `冴木丽`, `草野俊太郎`) · Verified (`OK: 06_泡影の匣/s07.txt 360`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
