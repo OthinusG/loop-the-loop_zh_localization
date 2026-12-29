@@ -150,5 +150,6 @@
 2026-12-29 · `07_石牢の姫/s12.txt` · 90 lines · Aligned (`拓都`, `蓝川`, `红莲`, `克拉斯特`, `回生市`, `冴木`, `珠璃`, `胜治`, `小林胜治`, `杨`) · Verified (`OK: 07_石牢の姫/s12.txt 90`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s13.txt` · 119 lines · Aligned (`龙雅`, `虎汰朗`, `守屋`, `美羽`, `飒乐`, `凛花`, `晴哉`, `LTL`, `久我家`, `骏`, `守屋林`, `园山`, `五十岚`, `泉`, `松本`) · Verified (`OK: 07_石牢の姫/s13.txt 119`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s14.txt` · 295 lines · Aligned (`虎汰朗`, `守屋`, `骏`, `飒乐`, `凛花`, `LTL`, `龙雅`, `晴哉`, `美羽`, `守屋林`, `端境`, `久我家`, `破断结界`, `噩梦之祭品`, `Lost`, `五十岚`, `园山`, `草野俊太郎`) · Verified (`OK: 07_石牢の姫/s14.txt 295`) · Runtime check pending.
+2026-12-29 · `07_石牢の姫/s15.txt` · 153 lines · Aligned (`守屋`, `美羽`, `晴哉`, `文哥`, `寅彦`, `虎汰朗`, `龙雅`, `歌野文吾`, `文吾`, `美智`, `幸司`, `琴音`, `优爱`, `千春`, `飒乐`, `守屋林`, `骏`, `真梨寅彦`, `泉`) · Verified (`OK: 07_石牢の姫/s15.txt 153`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
