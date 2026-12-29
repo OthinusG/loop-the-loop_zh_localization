@@ -64,6 +64,7 @@
 2026-12-29 · `04_錯綜の渦ep.0/s04.txt` · 112 lines · Aligned (`福本`, `丽`, `染水澄流`, `冴木`, `染水`, `织泽`, `安田`, `萤信出版`, `优姬`) · Verified (`OK: 04_錯綜の渦ep.0/s04.txt 112`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s05.txt` · 79 lines · Aligned (`福本`, `冴木`, `染水`, `I.D.E.A.`, `零`) · Verified (`OK: 04_錯綜の渦ep.0/s05.txt 79`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s06.txt` · 102 lines · Aligned (`冴木`, `I.D.E.A.`, `织泽`, `安田`, `月刊Innovation`, `优姬`, `锐人`, `小蒙`) · Verified (`OK: 04_錯綜の渦ep.0/s06.txt 102`) · Runtime check pending.
-2026-12-29 · `04_錯綜の渦ep.0/s07.txt` · 165 lines · Aligned (`下村伦彦`, `I.D.E.A.`, `下村`, `奈都子`, `织泽`, `冴木丽`, `优姬`, `柴多`, `零`, `染水`, `丽大人`, `圆町连续失踪事件`) · Verified pending.
+2026-12-29 · `04_錯綜の渦ep.0/s07.txt` · 165 lines · Aligned (`下村伦彦`, `I.D.E.A.`, `下村`, `奈都子`, `织泽`, `冴木丽`, `优姬`, `柴多`, `零`, `染水`, `丽大人`, `圆町连续失踪事件`) · Verified (`OK: 04_錯綜の渦ep.0/s07.txt 165`) · Runtime check pending.
+2026-12-29 · `04_錯綜の渦ep.0/s08.txt` · 62 lines · Aligned (`冴木`, `柴多`, `优姬`, `明里`, `织泽`, `织泽优姬`, `锐人`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
