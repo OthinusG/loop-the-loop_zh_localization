@@ -86,5 +86,6 @@
 2026-12-29 · `05_藝術家の庭/s15.txt` · 251 lines · Aligned (`昇`, `枫`, `朱希`, `夏梨`, `陆`, `冴木`, `拓都`, `艺术家之庭`, `雫`, `克蕾雅`, `文`, `苏茜`, `优姬`, `绘里花`, `开`, `杰伊`, `千咲`, `LTL`, `洋馆`, `杉山`, `狩野`, `逃脱之钥`, `四谛`, `新鬼四谛`, `织泽`, `咲人`, `丽大人`, `零弥`) · Verified (`OK: 05_藝術家の庭/s15.txt 251`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s16.txt` · 227 lines · Aligned (`新鬼四谛`, `苦恼`, `杉山`, `四谛`, `昇`, `朱希`, `金山葵`, `蓝川拓都`, `冴木`, `洋馆`, `千咲`, `杰伊`, `高崎次郎`, `陆`, `开`, `克蕾雅`, `雫`, `绘里花`, `优姬`, `文`, `夏梨`, `宝条昇`, `翔`, `二之宫枫`, `枫`) · Verified (`OK: 05_藝術家の庭/s16.txt 227`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s17.txt` · 138 lines · Aligned (`苦恼`, `四谛`, `杉山`, `朱希`, `谎言`, `jealousy`, `新鬼四谛`, `杰伊`, `绘里花`, `陆`, `克蕾雅`, `吴石温子`, `雫`, `开`, `柳本开`, `夏梨`, `冴木`, `苏茜`, `千咲`) · Verified (`OK: 05_藝術家の庭/s17.txt 138`) · Runtime check pending.
+2026-12-29 · `05_藝術家の庭/s18.txt` · 148 lines · Aligned (`夏梨`, `朱希`, `蓝川拓都`, `安孙子陆`, `陆`, `a sacrifice`, `新鬼四谛`, `克蕾雅`, `开`, `杰伊`, `织泽锐人`, `拓都`, `冴木`, `LTL`, `杉山`, `枫`, `绘里花`, `雫`, `千咲`) · Verified (`OK: 05_藝術家の庭/s18.txt 148`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
