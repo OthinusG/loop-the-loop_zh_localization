@@ -24,6 +24,7 @@
 2026-12-28 · `03_錯綜の渦/s03.txt` · 143 lines · Aligned (`陆`, `冴木零`, `夏梨`, `拓都`, `冴木丽`, `丽大人`, `下村`, `染水`, `I.D.E.A.`, `杰伊`, `开`, `克蕾雅`, `冴游`) · Verified (`OK: 03_錯綜の渦/s03.txt 143`) · Runtime check pending.
 2026-12-29 · `03_錯綜の渦/s04.txt` · 168 lines · Aligned (`零`, `拓都`, `染水`, `陆`, `夏梨`, `绘里花`, `优姬`, `锐人`, `小锐`, `冴木`, `二之宫`, `铁干`, `开`, `克蕾雅`, `文`, `杰伊`, `下村`, `I.D.E.A.`, `福本`, `织泽`, `朱希`, `枫`, `翔`) · Verified (`OK: 03_錯綜の渦/s04.txt 168`) · Runtime check pending.
 2026-12-29 · `03_錯綜の渦/s05.txt` · 258 lines · Aligned (`冴木`, `下村`, `染水`, `陆`, `零`, `夏梨`, `锐人`, `小锐`, `优姬`, `拓都`, `零弥`, `枫`, `杰伊`, `开`, `绘里花`, `LOOP THE LOOP`, `LTL`, `噩梦之祭品`, `草野俊太郎`, `铁干`, `晶子`) · Verified (`OK: 03_錯綜の渦/s05.txt 258`) · Runtime check pending.
-2026-12-29 · `03_錯綜の渦/s06.txt` · 208 lines · Aligned (`零弥`, `绘里花`, `优姬`, `夏梨`, `锐人`, `小锐`, `陆`, `开`, `拓都`, `枫`, `翔`, `下村`, `零`, `文`, `高崎`, `草野俊太郎`, `噩梦之祭品`, `洋馆`, `安孙子`) · Verified pending.
+2026-12-29 · `03_錯綜の渦/s06.txt` · 208 lines · Aligned (`零弥`, `绘里花`, `优姬`, `夏梨`, `锐人`, `小锐`, `陆`, `开`, `拓都`, `枫`, `翔`, `下村`, `零`, `文`, `高崎`, `草野俊太郎`, `噩梦之祭品`, `洋馆`, `安孙子`) · Verified (`OK: 03_錯綜の渦/s06.txt 208`) · Runtime check pending.
+2026-12-29 · `03_錯綜の渦/s07.txt` · 266 lines · Aligned (`夏梨`, `锐人`, `小锐`, `阿陆`, `冴木`, `福本`, `下村`, `零`, `染水`, `拓都`, `翔`, `铁干`, `嵩村琉珂`, `琉珂`, `朱希`, `千咲`, `柴多宗孝`, `执念`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
