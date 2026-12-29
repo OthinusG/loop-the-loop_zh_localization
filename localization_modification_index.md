@@ -96,5 +96,6 @@
 2026-12-29 · `05_藝術家の庭/s25.txt` · 129 lines · Aligned (`吴石小姐`, `开`, `夏梨`, `枫`, `优姬`, `克蕾雅`, `小陆`, `陆`, `朱希`, `狩野`, `洋馆`, `零弥`, `冴游`, `藤崎小姐`, `拓都`, `昇`, `零弥`, `千咲`, `高崎先生`, `雫`, `杰伊`, `冴木`, `将死`) · Verified (`OK: 05_藝術家の庭/s25.txt 129`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s26.txt` · 193 lines · Aligned (`朱希`, `蓝川拓都`, `杰伊`, `雫`, `家族`, `拓都`, `狩野`, `绘里花`, `优姬`, `夏梨`, `织泽优姬`, `陆`, `荒川零弥`, `洋馆`, `琉珂`, `开`, `嵩村琉珂`, `零弥`) · Verified (`OK: 05_藝術家の庭/s26.txt 193`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s27.txt` · 138 lines · Aligned (`绘里花`, `琉珂`, `朱希`, `嵩村琉珂`, `荒川零弥`, `柳本开`, `英绘里花`, `狩野`, `夏梨`, `杉山`, `杰伊`, `零弥`, `拓都`, `冴木`, `狩野朱希`) · Verified (`OK: 05_藝術家の庭/s27.txt 138`) · Runtime check pending.
+2026-12-29 · `05_藝術家の庭/s28.txt` · 261 lines · Aligned (`朱希`, `雫`, `优姬`, `杰伊`, `零弥`, `狩野先生`, `新鬼四谛`, `LTL`, `船`, `洋馆`, `冴木`, `琉珂`, `四谛`, `you`, `拓都`, `夏梨`, `枫`, `千咲`, `谎言`, `a lie`, `alive`, `逃脱之钥`) · Verified (`OK: 05_藝術家の庭/s28.txt 261`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
