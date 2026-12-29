@@ -119,5 +119,6 @@
 2026-12-29 · `06_泡影の匣/s17.txt` · 116 lines · Aligned (`虎汰朗`, `龙雅`, `草野俊太郎`, `文凤出版`, `东野`) · Verified (`OK: 06_泡影の匣/s17.txt 116`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s18.txt` · 125 lines · Aligned (`虎汰朗`, `龙雅`, `回生市`, `东野`, `蓝川`, `G 县`, `朝松龙雅`, `泉虎汰朗`, `冴木丽`, `I.D.E.A.`, `Y 医院`, `安孙子陆`, `陆`, `文凤社`, `草野俊太郎`) · Verified (`OK: 06_泡影の匣/s18.txt 125`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s19.txt` · 124 lines · Aligned (`拓都`, `冴木`, `虎汰朗`, `龙雅`, `陆`, `Y 医院`, `LTL`, `草野俊太郎`, `下村`, `凛花`, `染水先生`, `海野贤治`, `海野`) · Verified (`OK: 06_泡影の匣/s19.txt 124`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s20.txt` · 207 lines · Aligned (`拓都`, `红莲`, `二之宫铁干`, `二之宫枫`, `枫大小姐`, `铁干师父`, `冴木`, `蓝川`) · Verified (`OK: 06_泡影の匣/s20.txt 207`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
