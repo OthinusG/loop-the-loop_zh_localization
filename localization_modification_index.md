@@ -59,6 +59,7 @@
 2026-12-29 · `03_錯綜の渦/s39.txt` · 133 lines · Aligned (`夏梨`, `杰伊`, `优姬`, `锐人`, `绘里花`, `文`, `枫`, `高崎`, `藤崎`, `二之宫`, `小锐`, `阿陆`, `陆`, `冴木`, `丽大人`, `下村`, `开`, `克蕾雅`, `柳本`, `苏茜`, `零`, `零弥`, `织泽`, `英`, `拓都`, `狩野朱希`, `错综之涡 episode.0`) · Verified (`FOLDER 03_錯綜の渦 OK: True files: 40 src: 6893 dst: 6893 dups: 0`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s00.txt` · 169 lines · Aligned (`零`, `冴木`, `染水`, `冴木丽`, `洋馆`, `蓝川拓都`, `拓都`, `陆`, `安孙子`, `下村`, `织泽锐人`, `I.D.E.A.`, `LTL`, `柴多`, `优姬`) · Verified (`OK: 04_錯綜の渦ep.0/s00.txt 169`) · Runtime check pending.
 2026-12-29 · `04_錯綜の渦ep.0/s01.txt` · 208 lines · Aligned (`锐人`, `福本锐人`, `冴木丽`, `冴木`, `优姬`, `明里`, `织泽`, `染水`, `零`, `柴多`, `鬼泽`, `LTL`, `拓都`, `陆`) · Verified (`OK: 04_錯綜の渦ep.0/s01.txt 208`) · Runtime check pending.
-2026-12-29 · `04_錯綜の渦ep.0/s02.txt` · 181 lines · Aligned (`福本`, `优姬`, `冴木`, `丽`, `狩野`, `朱希`, `杉山`, `零`, `下村`, `陆`, `奈都子`, `洋馆`, `一步`) · Verified pending.
+2026-12-29 · `04_錯綜の渦ep.0/s02.txt` · 181 lines · Aligned (`福本`, `优姬`, `冴木`, `丽`, `狩野`, `朱希`, `杉山`, `零`, `下村`, `陆`, `奈都子`, `洋馆`, `一步`) · Verified (`OK: 04_錯綜の渦ep.0/s02.txt 181`) · Runtime check pending.
+2026-12-29 · `04_錯綜の渦ep.0/s03.txt` · 212 lines · Aligned (`绘里花`, `零弥`, `小锐`, `夏梨`, `零`, `冴木`, `开`, `克蕾雅`, `拓都`, `杰伊`, `优姬`, `锐人`, `明里`, `曜子`, `安田`, `福本`, `萤信出版`, `织泽`, `织泽锐人`, `织泽优姬`, `丽`) · Verified pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
