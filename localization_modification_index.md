@@ -100,5 +100,6 @@
 2026-12-29 · `05_藝術家の庭/s29.txt` · 198 lines · Aligned (`夏梨`, `零弥`, `优姬`, `雫`, `冴木`, `千咲`, `陆`, `Lost`, `染水`, `LTL`, `杉山`, `金山`, `洋馆`, `拓都`, `朱希`, `开`, `绘里花`, `克蕾雅`, `琉珂`, `船`, `新鬼四谛`, `you`, `昇`, `a lie`, `alive`) · Verified (`OK: 05_藝術家の庭/s29.txt 198`) · Runtime check pending.
 2026-12-29 · `05_藝術家の庭/s30.txt` · 177 lines · Aligned (`宝条昇`, `狩野家`, `蓝川拓都`, `拓都`, `昇`, `朱希`, `枫`, `翔`, `咲人`, `绘里花`, `优姬`, `夏梨`, `零弥`, `文`, `杰伊`, `开`, `雫`, `克蕾雅`, `琉珂`, `泡影之匣`, `艺术家之庭`) · Verified (`FOLDER 05_藝術家の庭 OK`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s00.txt` · 269 lines · Aligned (`I.D.E.A.`, `下村`, `冴木`, `陆`, `回生市`, `安井电机`, `虎汰朗`, `龙雅`, `泉虎汰朗`, `朝松龙雅`, `冈本芽生`, `芽生`, `草野俊太郎`, `伊吉斯与西尔维娅`, `冴木丽`, `丽大人`, `文凤社`, `东野`, `西村`, `回实`, `弘兼晴哉`, `晴哉`) · Verified (`OK: 06_泡影の匣/s00.txt 269`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s01.txt` · 200 lines · Aligned (`虎汰朗`, `回实`, `龙雅`, `晴哉`, `芽生`, `园山飒乐`, `飒乐`, `LTL`, `噩梦之祭品`, `草野俊太郎`, `圆町连续失踪事件`, `冴木丽`, `丽大人`, `朝松`, `五十岚骏`, `骏`, `八云遥`, `遥`, `安井电机`, `泉虎汰朗`) · Verified (`OK: 06_泡影の匣/s01.txt 200`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
