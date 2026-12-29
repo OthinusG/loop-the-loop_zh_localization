@@ -114,5 +114,6 @@
 2026-12-29 · `06_泡影の匣/s12.txt` · 320 lines · Aligned (`凛花`, `飒乐`, `虎汰朗`, `龙雅`, `骏`, `松本`, `遥`, `LTL`, `拓都`, `东野`, `德夫`, `涉`, `佳苗`, `ひとみ`, `西村`, `绮堂美津子`, `噩梦之祭品`, `铃木史也`, `芽生`, `草野俊太郎`, `久我守屋`, `守屋`, `蓝川拓都`) · Verified (`OK: 06_泡影の匣/s12.txt 320`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s13.txt` · 125 lines · Aligned (`虎汰朗`, `龙雅`, `飒乐`, `园山`, `遥老师`, `LTL`, `冴木丽`, `I.D.E.A.`, `东野`, `骏`, `凛花`, `涉`, `德夫`, `ひとみ`, `佳苗`, `守屋`, `拓都`, `五十岚`, `朝松`, `泉`, `草野俊太郎`) · Verified (`OK: 06_泡影の匣/s13.txt 125`) · Runtime check pending.
 2026-12-29 · `06_泡影の匣/s14.txt` · 216 lines · Aligned (`拓都`, `冴木丽`, `东野`, `LTL`, `安孙子陆`, `陆`, `I.D.E.A.`, `圆町事件`, `朝户珠璃`, `久我守屋`, `久我家`, `二之宫铁干`, `藤堂红莲`, `鲜血之红莲`, `Y 医院`, `向井友宏`, `高田宪助`) · Verified (`OK: 06_泡影の匣/s14.txt 216`) · Runtime check pending.
+2026-12-29 · `06_泡影の匣/s15.txt` · 52 lines · Aligned (`拓都`, `冴木`, `飒乐`, `遥`, `佳苗`, `ひとみ`, `LTL`, `I.D.E.A.`, `UMA`, `虎汰朗`, `龙雅`, `骏`) · Verified (`OK: 06_泡影の匣/s15.txt 52`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
