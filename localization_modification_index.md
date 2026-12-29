@@ -162,5 +162,6 @@
 2026-12-29 · `07_石牢の姫/s24.txt` · 333 lines · Aligned (`凛花`, `飒乐`, `冴木`, `下村`, `海野`, `虎汰朗`, `美智`, `文吾`, `寅彦`, `幸司`, `守屋`, `优爱`, `千春`, `端境`, `琴音`, `久我`, `骏`, `五十岚`, `守屋林`, `晴哉`, `美羽`, `龙雅`, `土屋道雄`, `破断结界`, `馆`, `LTL`, `茂木铁哉`, `阿铁`) · Verified (`OK: 07_石牢の姫/s24.txt 333`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s25.txt` · 181 lines · Aligned (`虎汰朗`, `龙雅`, `美智`, `守屋`, `优爱`, `千春`, `寅彦`, `文吾`, `骏`, `幸司`, `琴音`, `五十岚`, `凛花`, `松本`, `端境`, `飒乐`, `破断结界`, `产灵`, `Lost`, `久我家`, `LTL`, `噩梦之祭品`, `美羽`) · Verified (`OK: 07_石牢の姫/s25.txt 181`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s26.txt` · 247 lines · Aligned (`守屋`, `幸司`, `琴音`, `优爱`, `千春`, `寅彦`, `骏`, `龙雅`, `虎汰朗`, `文吾`, `端境`, `园山`, `晴哉`, `飒乐`, `美羽`, `匣之炎`, `美智`, `泉`, `凛花`) · Verified (`OK: 07_石牢の姫/s26.txt 247`) · Runtime check pending.
+2026-12-29 · `07_石牢の姫/s27.txt` · 285 lines · Aligned (`幸司`, `文吾`, `千春`, `虎汰朗`, `龙雅`, `飒乐`, `美羽`, `琴音`, `守屋`, `优爱`, `凛花`, `骏`, `美智`, `晴哉`, `松本`, `LTL`, `端境`, `茂木铁哉`, `阿铁`, `主人`, `园山`, `五十岚`, `匣`, `守屋林`, `真梨寅彦`, `寅彦`, `泉`) · Verified (`OK: 07_石牢の姫/s27.txt 285`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
