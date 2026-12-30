@@ -296,5 +296,6 @@
 2026-12-30 · `11_虚飾の籠/s00.txt` · 64 lines · Aligned (`空木摇介`, `圆町连续失踪事件`, `冴木丽`, `神隐`, `口笼山隧道`) · Verified (`11 s00 OK: 64 058442 058505`) · Runtime check pending.
 2026-12-30 · `11_虚飾の籠/s01.txt` · 152 lines · Aligned (`口笼山隧道`, `草野俊太郎`, `神盾与西尔维娅`, `空木摇介`, `生首怨咒郎`, `蓝川`, `摇介`, `洋馆`, `神隐`) · Verified (`11 s01 OK: 152 058506 058660`) · Runtime check pending.
 2026-12-30 · `11_虚飾の籠/s02.txt` · 162 lines · Aligned (`蓝川`, `LTL`, `洋馆`, `草野俊太郎`, `生首老师`, `拓都`, `摇介`, `野泽朝美`, `朝美`, `盐原莉那`, `莉那`) · Verified (`11 s02 OK: 162 058661 058827`) · Runtime check pending.
+2026-12-30 · `11_虚飾の籠/s03.txt` · 144 lines · Aligned (`朝美`, `莉那`, `拓都`, `LTL`, `摇介`) · Verified (`11 s03 OK: 144 058828 058975`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
