@@ -257,5 +257,6 @@
 2026-12-30 · `09_歯車の島/s33.txt` · 101 lines · Aligned (`冴木丽`, `冴木`, `朝户喜多郎`, `珠璃`, `久我家`, `梦幻岛`, `彼得`, `狩野朱希`, `大会`, `下村`, `朝户家`, `二之宫`, `真壁`, `煌贵`, `LTL`, `破断结界`, `迷企罗`) · Verified (`09 s33 OK: 101 052206 052307`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s34.txt` · 75 lines · Aligned (`冴木`, `喜多郎`, `琴音`, `克莱尔`, `废矿`, `LTL`, `下村`, `社会回归计划`, `彼得`, `煌贵`, `冴木丽`, `真壁`, `千纱`, `花凛`, `珠璃`, `梦幻岛`, `蓝川拓都`, `狩野朱希`, `白昼梦之墓`, `齿轮之岛`) · Verified (`09 s34 OK: 75 052308 052383`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s00.txt` · 95 lines · Aligned (`琴音`, `I.D.E.A.`, `陆`, `珠璃`, `安孙子陆`, `花凛`, `小陆`, `拓都`, `结川村`, `文吾`, `丽`, `蓝川`, `彼得`, `米哈伊尔`, `真壁`, `冴木丽`, `LTL`, `狩野朱希`) · Verified (`10 s00 OK: 95 052384 052480`) · Runtime check pending.
+2026-12-30 · `10_白昼夢の墓/s01.txt` · 126 lines · Aligned (`珠璃`, `真壁`, `彼得`, `结川村`, `冴木丽`, `虎汰朗`, `朝户家`, `大会`, `朝户喜多郎`, `宝条集团`, `梦幻岛`) · Verified (`10 s01 OK: 126 052481 052607`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
