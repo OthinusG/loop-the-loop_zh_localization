@@ -244,5 +244,6 @@
 2026-12-30 · `09_歯車の島/s20.txt` · 224 lines · Aligned (`克莱尔`, `骏`, `伊差`, `绵引`, `麻友理`, `尚树`, `翼`, `虎汰朗`, `丽`, `高志`, `琴音`, `LTL`, `商崎`, `翼主厨`, `泉`, `龙雅`, `凛花`, `飒乐`, `魔像`, `产灵`, `隼人`, `五十岚`, `海野`, `少东家`) · Verified (`09 s20 OK: 224 049777 050007`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s21.txt` · 179 lines · Aligned (`琴音`, `麻友理`, `少东家`, `翼`, `飒乐`, `高志`, `伊差`, `虎汰朗`, `浩二`, `LTL`, `龙雅`, `翼主厨`, `丽`, `商崎`, `尚树`, `绵引`, `凛花`, `克莱尔`, `园山`, `松本`) · Verified (`09 s21 OK: 179 050008 050194`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s22.txt` · 272 lines · Aligned (`少东家`, `虎汰朗`, `麻友理`, `翼`, `尚树`, `绵引`, `高志`, `丽`, `商崎`, `伊差`, `琴音`, `龙雅`, `泉`, `凛花`, `飒乐`, `LTL`, `忍者虎`, `朝松`, `冴木`, `下村`, `I.D.E.A.`, `克莱尔`, `松本`, `五十岚`, `弘兼`, `梓`, `翼主厨`) · Verified (`09 s22 OK: 272 050195 050475`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s23.txt` · 217 lines · Aligned (`翼`, `尚树`, `高志`, `虎汰朗`, `龙雅`, `丽`, `麻友理`, `翼主厨`, `少东家`, `伊差`, `海野`, `商崎`, `松本`, `绵引`, `LTL`) · Verified (`09 s23 OK: 217 050477 050702`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
