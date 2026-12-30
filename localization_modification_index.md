@@ -379,5 +379,6 @@
 2026-12-30 · `16_短篇集02/s18.txt` · 91 lines · Aligned (`绘理香`, `洋馆`, `流花`, `凯`, `冴木`, `花凛`, `丽大人`, `艾里克`) · Verified (`16 s18 OK: 91 068068 068161`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s19.txt` · 172 lines · Aligned (`丽`, `洋馆`, `冴游`, `枫`, `花凛`, `由纪`, `藤崎`, `织泽`, `拓都`, `绘理香`, `流花`, `凯`, `丽大人`, `冴木`, `柳本`, `彩`, `阿秋`, `杰伊`, `克蕾雅`, `英`, `高崎`, `二之宫`) · Verified (`16 s19 OK: 172 068163 068334`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s20.txt` · 72 lines · Aligned (`洋馆`, `丽`, `凯`, `绘理香`, `克蕾雅`) · Verified (`16 s20 OK: 72 068335 068406`) · Runtime check pending.
+2026-12-30 · `16_短篇集02/s21.txt` · 235 lines · Aligned (`洋馆`, `冴木`, `黑岩`, `丽`, `拓都`, `奈都子`, `真咲`, `荒川丽弥`, `由纪`, `宗孝`, `慈稳`, `纱绫`, `若松`, `枫`, `常叶`, `伊宗`, `弥生`, `江田`, `花凛`, `冴木丽`) · Verified (`16 s21 OK: 235 068407 068645`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
