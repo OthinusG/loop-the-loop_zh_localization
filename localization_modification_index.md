@@ -240,5 +240,6 @@
 2026-12-30 · `09_歯車の島/s16.txt` · 126 lines · Aligned (`丽`, `翼`, `虎汰朗`, `LTL`, `隼人`, `尚树`, `克莱尔`, `麻友理`, `琴音`, `高志`, `忍者虎`, `伊差`, `绵引`, `松本`, `晴哉`, `凛花`, `骏`, `五十岚`, `飒乐`, `试炼之间`, `弘兼`, `园山`, `芽生`, `龙雅`) · Verified (`09 s16 OK: 126 049045 049172`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s17.txt` · 282 lines · Aligned (`麻友理`, `尚树`, `虎汰朗`, `丽`, `魔像`, `LTL`, `飒乐`, `人生双陆`, `五十岚`, `珠璃`, `翼`, `商崎`, `龙雅`, `海野`, `隼人`, `园山`, `晴哉`, `白桦虹助`, `白桦止水`, `齿轮之岛`, `试炼之间`, `骏`, `绵引`, `伊差`, `芽生`, `梓`, `研太`, `琴音`, `克莱尔`, `弘兼`, `美羽`, `凛花`, `冈本`, `朝松`) · Verified (`09 s17 OK: 282 049173 049464`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s18.txt` · 213 lines · Aligned (`丽`, `飒乐`, `凛花`, `虎汰朗`, `龙雅`, `骏`, `克莱尔`, `琴音`, `麻友理`, `尚树`, `绵引`, `翼`, `伊差`, `高志`, `弘兼`, `冈本`, `五十岚`, `朝松`, `冴木`, `I.D.E.A.`, `晴哉`, `芽生`, `L-men`, `试炼之间`, `冴木丽`) · Verified (`09 s18 OK: 213 049466 049692`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s19.txt` · 82 lines · Aligned (`杉山`, `狩野朱希`, `I.D.E.A.`, `冴木`, `朱希`, `齿轮之岛`, `白桦虹助`, `白桦止水`) · Verified (`09 s19 OK: 82 049695 049776`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
