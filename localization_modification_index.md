@@ -264,5 +264,6 @@
 2026-12-30 · `10_白昼夢の墓/s05.txt` · 152 lines · Aligned (`真壁`, `彼得`, `朝户家`, `梦幻岛`, `大会`, `迷企罗`, `米哈伊尔`, `伽代`, `摩虎罗`, `婆婆大人`, `守屋`, `久我守屋`, `久我水晶`, `安底罗`, `伐折罗`, `招杜罗`, `因陀罗`, `真达罗`, `毗羯罗`, `珊底罗`, `英彦`, `佐助`, `朝户喜多郎`, `宫毗罗`, `阿你罗`) · Verified (`10 s05 OK: 152 053132 053288`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s06.txt` · 142 lines · Aligned (`拓都`, `彼得`, `水晶`, `红莲`, `狩野`, `LTL`, `朱希`, `杉山`, `蓝川`, `庭`, `文吾`, `珠璃`, `昇`, `大会`, `真壁`, `冴木`) · Verified (`10 s06 OK: 142 053289 053437`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s07.txt` · 114 lines · Aligned (`冴木`, `虎汰朗`, `下村`, `珠璃`, `真壁`, `彼得`, `陆`, `琴音`, `水晶`, `红莲`, `拓都`, `LTL`, `龙雅`, `美羽`, `鸫`, `安井电器`, `冴木丽`, `狩野朱希`, `丽`, `骏`, `守屋`, `园山`, `松本`, `五十岚`) · Verified (`10 s07 OK: 114 053438 053554`) · Runtime check pending.
+2026-12-30 · `10_白昼夢の墓/s08.txt` · 146 lines · Aligned (`中畑`, `久我`, `拓都`, `红莲`, `守屋`, `骏`, `朝户家`, `朝户喜多郎`, `真壁`, `伐折罗`, `摩虎罗`, `毗羯罗`, `波夷罗`, `因陀罗`, `真达罗`, `朝户珠璃`, `大会`, `彼得`, `米哈伊尔`, `梦幻岛`, `伽代`, `FBI`, `海野`, `I.D.E.A.`, `陆`, `喜多郎`, `琴音`, `冴木`, `安孙子`, `蓝川`, `歌野文吾`) · Verified (`10 s08 OK: 146 053555 053703`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
