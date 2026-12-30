@@ -191,5 +191,6 @@
 2026-12-30 · `08_幽明の宴/s09.txt` · 78 lines · Aligned (`琴音`, `克莱尔`, `下村`) · Verified (`OK: 08_幽明の宴/s09.txt 78`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s10.txt` · 250 lines · Aligned (`I.D.E.A.`, `海野`, `陆`, `雏子`, `花凛`, `冴木`, `回生市`, `泉君`, `蓝川`, `拓都`, `结川村`, `坂口`, `红莲`, `虎汰朗`, `龙雅`, `文吾`, `坂口修司`, `宫下庄`, `巴`, `佐藤巴`, `宫下巴`, `草野俊太郎`, `奈奈`, `麻理`, `美子`, `结衣`) · Verified (`OK: 08_幽明の宴/s10.txt 250`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s11.txt` · 132 lines · Aligned (`结衣`, `拓都`, `虎汰朗`, `巴`, `宫下`, `泷泽零司`, `坂口修司`, `狩野朱希`, `板垣梢江`, `蓝川拓都`, `朱希`, `龙雅`, `红莲`) · Verified (`OK: 08_幽明の宴/s11.txt 132`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s12.txt` · 189 lines · Aligned (`拓都`, `泷泽`, `巴`, `红莲`, `迫间`, `坂口`, `虎汰朗`, `龙雅`, `草野俊太郎`, `结川`, `宫下庄`, `遥老师`, `园山`, `格兰塞雷尼特结川`, `海野`, `飒乐`, `凛花`, `骏`, `晴哉`, `芽生`, `守屋`, `大吾`, `隼人`, `真代`, `蕾娅`, `兰酱`) · Verified (`OK: 08_幽明の宴/s12.txt 189`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
