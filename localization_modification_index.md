@@ -321,5 +321,6 @@
 2026-12-30 · `13_もしもレミが女の子だったら/s00.txt` · 192 lines · Aligned (`丽`, `冴木丽`, `丽大人`, `洋馆`, `花凛`, `拓都`, `彩`, `黑岩`, `藤崎花凛`, `荒川丽`, `蓝川拓都`, `绘理香`, `流花`, `凯`, `柳本凯`, `嵩村流花`, `清圆学园`, `圆町`) · Verified (`13 s00 OK: 192 061152 061347`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s01.txt` · 146 lines · Aligned (`由纪`, `洋馆`, `花凛`, `丽`, `织泽优姬`, `二之宫枫`, `枫`, `拓都`, `冴游`, `冴木`, `凯`, `流花`, `绘理香`, `克蕾雅`, `杰伊`) · Verified (`13 s01 OK: 146 061348 061496`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s02.txt` · 183 lines · Aligned (`由纪`, `丽`, `杰伊`, `高崎次郎`, `花凛`, `流花`, `绘理香`, `冴游`, `黑岩文`, `彩`, `草野俊太郎`, `神盾与西尔维娅`, `神西`, `冴木`, `狩野朱希`, `凯`, `拓都`, `枫`) · Verified (`13 s02 OK: 183 061497 061687`) · Runtime check pending.
+2026-12-30 · `13_もしもレミが女の子だったら/s03.txt` · 170 lines · Aligned (`丽`, `花凛`, `流花`, `绘理香`, `凯`, `由纪`, `枫`, `拓都`, `彩`, `冴木`, `狩野`, `杰伊`) · Verified (`13 s03 OK: 170 061688 061868`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
