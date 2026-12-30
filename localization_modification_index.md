@@ -388,5 +388,6 @@
 2026-12-30 · `17_短篇集03/s03.txt` · 127 lines · Aligned (`丽`, `花凛`, `拓都`, `绘理香`, `由纪`, `彩`, `草野`, `神盾与西尔维娅`, `神盾`, `凯`, `杰伊`, `普拉姆`, `织泽`, `英`) · Verified (`17 s03 OK: 127 069831 069959`) · Runtime check pending.
 2026-12-30 · `17_短篇集03/s04.txt` · 74 lines · Aligned (`下村`, `陆`, `雫`, `至尊·伽马·丽号`, `究极·伽马·丽号`, `冴木`, `冴木丽`) · Verified (`17 s04 OK: 74 069960 070033`) · Runtime check pending.
 2026-12-30 · `17_短篇集03/s05.txt` · 100 lines · Aligned (`杰伊`, `翔`, `蓝川`, `枫`) · Verified (`17 s05 OK: 100 070034 070136`) · Runtime check pending.
+2026-12-30 · `17_短篇集03/s06.txt` · 137 lines · Aligned (`雫`, `蓝川`, `下村`, `织泽优姬`, `藤崎夏梨`, `花凛`, `由纪`, `拓都`, `丽`, `冴木`) · Verified (`17 s06 OK: 137 070137 070276`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
