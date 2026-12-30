@@ -332,5 +332,6 @@
 2026-12-30 · `14_積み木の塔/s03.txt` · 73 lines · Aligned (`冴木丽`, `丽`, `一步`, `樱`, `奖励会`, `名人`) · Verified (`14 s03 OK: 73 062549 062621`) · Runtime check pending.
 2026-12-30 · `14_積み木の塔/s04.txt` · 40 lines · Aligned (`一步`, `樱`, `丽`, `雫`, `奖励会`, `冴木`) · Verified (`14 s04 OK: 40 062622 062662`) · Runtime check pending.
 2026-12-30 · `14_積み木の塔/s05.txt` · 104 lines · Aligned (`樱`, `一步`, `毛利`, `奖励会`, `丽`, `雫`, `零`) · Verified (`14 s05 OK: 104 062663 062767`) · Runtime check pending.
+2026-12-30 · `14_積み木の塔/s06.txt` · 59 lines · Aligned (`伊宗`, `冴木丽`, `夏子`, `真咲`, `洋馆`) · Verified (`14 s06 OK: 59 062768 062828`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
