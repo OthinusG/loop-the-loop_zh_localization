@@ -259,5 +259,6 @@
 2026-12-30 · `10_白昼夢の墓/s00.txt` · 95 lines · Aligned (`琴音`, `I.D.E.A.`, `陆`, `珠璃`, `安孙子陆`, `花凛`, `小陆`, `拓都`, `结川村`, `文吾`, `丽`, `蓝川`, `彼得`, `米哈伊尔`, `真壁`, `冴木丽`, `LTL`, `狩野朱希`) · Verified (`10 s00 OK: 95 052384 052480`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s01.txt` · 126 lines · Aligned (`珠璃`, `真壁`, `彼得`, `结川村`, `冴木丽`, `虎汰朗`, `朝户家`, `大会`, `朝户喜多郎`, `宝条集团`, `梦幻岛`) · Verified (`10 s01 OK: 126 052481 052607`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s02.txt` · 154 lines · Aligned (`琴音`, `拓都`, `水晶`, `红莲`, `克拉斯特`, `蓝川`, `杨`, `小林`, `彼得`, `鲜血之红莲`, `冴木`) · Verified (`10 s02 OK: 154 052608 052764`) · Runtime check pending.
+2026-12-30 · `10_白昼夢の墓/s03.txt` · 162 lines · Aligned (`冴木`, `陆`, `琴音`, `拓都`, `真壁`, `彼得`, `下村`, `克莱尔`, `吴石`, `凯`, `久我水晶`, `朝户喜多郎`, `梦幻岛`, `珠璃`, `藤堂`, `蓝川`, `朝户家`, `大会`, `真壁煌贵`, `圆町连续失踪事件`, `馆`, `LTL`, `冴木丽`, `夏子`) · Verified (`10 s03 OK: 162 052766 052931`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
