@@ -199,5 +199,6 @@
 2026-12-30 · `08_幽明の宴/s17.txt` · 314 lines · Aligned (`拓都`, `坂口`, `人生双陆`, `虎汰朗`, `隼人`, `飒乐`, `结衣`, `凛花`, `芽生`, `骏`, `晴哉`, `珠璃`, `水晶`, `巴`, `龙雅`, `五十岚`, `冴木`) · Verified (`OK: 08_幽明の宴/s17.txt 314`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s18.txt` · 189 lines · Aligned (`骏`, `拓都`, `凛花`, `飒乐`, `泷泽`, `巴`, `结衣`, `坂口`, `虎汰朗`, `珠璃`, `水晶`, `破断结界`, `晴哉`, `蒙德汉堡`, `龙雅`, `芽生`, `LTL`, `真壁`, `Lost`, `隼人`, `大吾`, `庭院`, `守屋`, `守屋林`, `红莲`, `噩梦之祭品`, `兰`, `麻世`, `玲爱`, `梓`, `鸫`) · Verified (`OK: 08_幽明の宴/s18.txt 189`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s19.txt` · 270 lines · Aligned (`珠璃`, `水晶`, `泷泽`, `虎汰朗`, `拓都`, `骏`, `龙雅`, `玲爱`, `麻世`, `兰`, `LTL`, `大吾`, `隼人`, `一马`, `研太`, `鸫`, `梓`, `人生双陆`, `芽生`, `飒乐`, `晴哉`, `凛花`, `巴`, `坂口`, `破断结界`, `废矿`, `馆`, `久我一族`, `冴木丽`, `文吾`, `守屋`, `朝户`, `石牢之姬`, `伽代`, `Lost`) · Verified (`OK: 08_幽明の宴/s19.txt 270`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s20.txt` · 156 lines · Aligned (`水晶`, `拓都`, `珠璃`, `虎汰朗`, `龙雅`, `骏`, `泷泽`, `研太`, `梓`, `一马`, `兰`, `玲爱`, `麻世`, `鸫`, `大吾`, `隼人`, `LTL`, `Lost`, `飒乐`, `巴`, `守屋`, `红莲`, `久我水晶`) · Verified (`OK: 08_幽明の宴/s20.txt 156`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
