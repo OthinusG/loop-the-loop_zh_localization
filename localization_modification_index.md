@@ -219,5 +219,6 @@
 2026-12-30 · `08_幽明の宴/s37.txt` · 304 lines · Aligned (`梓`, `研太`, `拓都`, `蓝川`, `一马`, `鸫`, `虎汰朗`, `弘兼`, `晴哉`, `巴`, `飒乐`, `结衣`, `人生双陆`, `LTL`, `坂口`, `珠璃`, `凛花`, `芽生`, `龙雅`, `园山飒乐`, `松本凛花`, `格兰塞雷尼特`, `文吾`, `朝松`, `五十岚`) · Verified (`08 s37 OK: 304 045115 045425`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s38.txt` · 43 lines · Aligned (`LTL`, `研太`, `梓`, `一马`, `鸫`, `蓝川`) · Verified (`08 s38 OK: 43 045426 045472`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s39.txt` · 327 lines · Aligned (`鸫`, `下村`, `一马`, `虎汰朗`, `龙雅`, `泷泽`, `芽生`, `飒乐`, `晴哉`, `骏`, `凛花`, `巴`, `LTL`, `兰`, `麻世`, `玲爱`, `梓`, `隼人`, `大吾`, `冴木`, `I.D.E.A.`, `守屋`, `美羽`, `弘兼`, `朝松`, `红莲`, `水晶`, `式鬼`, `摩虎罗`, `珊底罗`, `藤堂红莲`, `久我守屋`, `蓝川拓都`, `破断结界`, `废矿`, `伐折罗`, `安底罗`, `伽代`, `克拉斯特`, `珠璃`, `回生市`, `迫间`, `文吾`, `结衣`) · Verified (`08 s39 OK: 327 045473 045802`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s40.txt` · 86 lines · Aligned (`冴木`, `下村`, `琴音`, `克莱尔`, `LTL`, `木田原鸫`, `梓`, `圆山研太`, `朝户喜多郎`, `珠璃`, `拓都`, `红莲`, `真壁`, `久我一族`) · Verified (`08 s40 OK: 86 045804 045893`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
