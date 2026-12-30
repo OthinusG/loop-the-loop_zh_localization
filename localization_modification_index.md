@@ -180,5 +180,6 @@
 2026-12-30 · `07_石牢の姫/s42.txt` · 183 lines · Aligned (`守屋`, `水晶`, `珠璃`, `安底罗`, `伐折罗`, `虎汰朗`, `蓝川`, `破断结界`, `久我家`, `骏`, `红莲`, `冴木`, `回生市`, `LTL`, `拓都`, `龙雅`, `凛花`, `飒乐`, `晴哉`, `美羽`, `下村`, `守屋林`, `琴音`, `寅彦`, `幸司`, `五十岚`, `海野`, `久我守屋`, `朝户珠璃`) · Verified (`OK: 07_石牢の姫/s42.txt 183`) · Runtime check pending.
 2026-12-30 · `07_石牢の姫/s43.txt` · 88 lines · Aligned (`守屋`, `冴木丽`, `下村`, `久我家`, `拓都`, `红莲`, `琴音`, `LTL`, `文吾`, `Lost`, `端境`, `优爱`, `千春`, `幸司`, `假面`, `朝户`, `珠璃`, `金山`, `朝户喜太郎`, `水晶`, `真壁`, `幽明之宴`, `石牢之姬`) · Verified (`OK: 07_石牢の姫/s43.txt 88`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s00.txt` · 155 lines · Aligned (`LTL`, `虎汰朗`, `骏`, `冴木`, `守屋`, `五十岚`, `朝户家`, `久我一族`, `拓都`, `回生市`, `下村`, `冈嶋`, `琴音`, `陆`, `露卡`, `江田`, `红莲`, `藤堂`, `久我守屋`, `蓝川`, `文吾`, `迫间`, `圆町连续失踪事件`, `馆`, `漩涡`, `庭院`) · Verified (`OK: 08_幽明の宴/s00.txt 155`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s01.txt` · 148 lines · Aligned (`草野老师`, `下村`, `虎汰朗`, `龙雅`, `拓都`, `遥老师`, `克拉斯特`, `小林`, `红莲`, `蓝川`, `冴木`, `枫`) · Verified (`OK: 08_幽明の宴/s01.txt 148`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
