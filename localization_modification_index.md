@@ -184,5 +184,6 @@
 2026-12-30 · `08_幽明の宴/s02.txt` · 132 lines · Aligned (`龙雅`, `虎汰朗`, `骏`, `拓都`, `晴哉`, `凛花`, `园山`, `飒乐`, `L成员`, `LTL`, `寅彦`, `美智`, `五十岚`, `泉`, `朝松`) · Verified (`OK: 08_幽明の宴/s02.txt 132`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s03.txt` · 128 lines · Aligned (`拓都`, `冴木`, `红莲`, `珠璃`, `克拉斯特`, `小林`, `杨`, `蓝川`, `狩野朱希`, `陆`, `馆`, `真壁`, `朝户喜多郎`, `理事会`, `破断结界`, `LTL`, `久我一族`, `虎汰朗`) · Verified (`OK: 08_幽明の宴/s03.txt 128`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s04.txt` · 236 lines · Aligned (`龙雅`, `虎汰朗`, `晴哉`, `凛花`, `飒乐`, `骏`, `泉`, `L成员`, `冴木丽`, `芽生`, `雪原智基`, `回生市`, `LTL`, `久我守屋`, `中畑`, `守屋林`, `守屋`, `人生双陆`) · Verified (`OK: 08_幽明の宴/s04.txt 236`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s05.txt` · 264 lines · Aligned (`芽生`, `守屋`, `虎汰朗`, `龙雅`, `飒乐`, `凛花`, `冈本芽生`, `松本凛花`, `晴哉`, `骏`, `中畑`, `人生双陆`, `守屋林`, `式鬼`, `伐折罗`, `五十岚`, `朝松`) · Verified (`OK: 08_幽明の宴/s05.txt 264`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
