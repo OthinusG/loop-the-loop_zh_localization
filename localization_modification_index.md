@@ -336,5 +336,6 @@
 2026-12-30 · `14_積み木の塔/s07.txt` · 63 lines · Aligned (`若松靖男`, `圆町连续失踪事件`, `草野`) · Verified (`14 s07 OK: 63 062829 062891`) · Runtime check pending.
 2026-12-30 · `15_短篇集01/s00.txt` · 134 lines · Aligned (`洋馆的邀请`, `蓝川拓都`, `草野俊太郎`, `圆町`, `拓都`, `丽大人`, `洋馆`, `冴木`, `藤崎花凛`, `花凛`) · Verified (`15 s00 OK: 134 062892 063026`) · Runtime check pending.
 2026-12-30 · `15_短篇集01/s01.txt` · 218 lines · Aligned (`二之宫枫`, `拓都`, `二之宫`, `洋馆`, `枫`, `花凛`, `藤崎`, `蓝川`, `冴木`) · Verified (`15 s01 OK: 218 063027 063247`) · Runtime check pending.
+2026-12-30 · `15_短篇集01/s02.txt` · 61 lines · Aligned (`花凛`, `枫`, `拓都`, `由纪`, `冴木`, `洋馆`) · Verified (`15 s02 OK: 61 063248 063315`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
