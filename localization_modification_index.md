@@ -382,5 +382,6 @@
 2026-12-30 · `16_短篇集02/s21.txt` · 235 lines · Aligned (`洋馆`, `冴木`, `黑岩`, `丽`, `拓都`, `奈都子`, `真咲`, `荒川丽弥`, `由纪`, `宗孝`, `慈稳`, `纱绫`, `若松`, `枫`, `常叶`, `伊宗`, `弥生`, `江田`, `花凛`, `冴木丽`) · Verified (`16 s21 OK: 235 068407 068645`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s22.txt` · 231 lines · Aligned (`洋馆`, `凯`, `丽`, `宗孝`, `拓都`, `真咲`, `冴木`, `奈都子`, `花凛`, `绘理香`, `流花`, `弥生`, `常叶`, `枫`, `纱绫`, `由纪`, `慈稳`, `杰伊`, `丽大人`, `藤崎`, `若松`) · Verified (`16 s22 OK: 231 068646 068878`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s23.txt` · 314 lines · Aligned (`流花`, `丽`, `绘理香`, `奈都子`, `洋馆`, `凯`, `花凛`, `由纪`, `美月`, `纱绫`, `柳本`, `真咲`, `弥生`, `彩`, `常叶`, `枫`, `慈稳`, `拓都`, `冴木`, `若松`, `冴游`) · Verified (`16 s23 OK: 314 068879 069194`) · Runtime check pending.
+2026-12-30 · `17_短篇集03/s00.txt` · 355 lines · Aligned (`绘理香`, `花凛`, `丽`, `由纪`, `崎人`, `崎蒂`, `藤崎`, `冴木`, `丽大人`, `阿秋`, `拓都`, `枫`, `彩`, `凯`, `鬼泽`, `明里`, `洋馆`, `流花`, `织泽`, `邦乔维`) · Verified (`17 s00 OK: 355 069195 069568`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
