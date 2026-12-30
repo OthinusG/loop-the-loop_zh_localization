@@ -372,5 +372,6 @@
 2026-12-30 · `16_短篇集02/s11.txt` · 154 lines · Aligned (`随波逐流`, `中内美月`, `常叶`, `慈稳`, `若松`, `纱绫`, `洋馆`, `丽大人`, `宗孝`, `奈都子`, `冴木`, `真咲`) · Verified (`16 s11 OK: 154 067183 067339`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s12.txt` · 135 lines · Aligned (`柴多宗孝`, `千纱`, `粉红黑暗`, `洋馆`, `真咲`, `奈都子`, `伊宗`, `弥生`, `美月`, `冴木`, `慈稳`, `若松`, `江田`, `常叶`, `纱绫`) · Verified (`16 s12 OK: 135 067340 067477`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s13.txt` · 96 lines · Aligned (`常叶`, `洋馆`, `纱绫`, `宗孝`, `粉红黑暗`, `丽大人`) · Verified (`16 s13 OK: 96 067478 067575`) · Runtime check pending.
+2026-12-30 · `16_短篇集02/s14.txt` · 160 lines · Aligned (`江田荣路`, `圆町`, `常叶`, `洋馆`, `冴木`, `冴木丽`, `弥生`, `若松`, `纱绫`, `美月`, `慈稳`, `奈都子`, `伊宗`) · Verified (`16 s14 OK: 160 067576 067735`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
