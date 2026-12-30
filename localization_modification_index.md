@@ -294,5 +294,7 @@
 2026-12-30 · `10_白昼夢の墓/s35.txt` · 224 lines · Aligned (`克蕾雅`, `狩野朱希`, `虎汰朗`, `树里`, `骏`, `凌牙`, `诚也`, `园山`, `凯`, `丽`, `绘理香`, `花凛`, `文悟`, `琴音`, `拓都`, `流花`, `因陀罗`, `彼得`, `真达罗`, `冴木`, `陆`, `摩虎罗`, `久我家`, `喜多郎`, `伽代`, `安孙子`, `枫`, `昇`, `下村`, `杉山`, `五十岚`, `冈本`, `弘兼`, `翼`, `莎拉`) · Verified (`10 s35 OK: 224 058146 058374`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s36.txt` · 66 lines · Aligned (`健太`, `和真`, `结川村`, `红莲`, `SPV`, `百地`, `正宗`, `LTL`, `守屋`, `诺里助`, `开实`, `丽`, `冴木`, `雫`, `由纪`, `彩`, `绘理香`, `花凛`, `莎拉`, `凛花`, `美衣`, `摇荡之棺`, `白昼梦之墓`) · Verified (`10 s36 OK: 66 058375 058441`) · Runtime check pending.
 2026-12-30 · `11_虚飾の籠/s00.txt` · 64 lines · Aligned (`空木摇介`, `圆町连续失踪事件`, `冴木丽`, `神隐`, `口笼山隧道`) · Verified (`11 s00 OK: 64 058442 058505`) · Runtime check pending.
+2026-12-30 · `11_虚飾の籠/s01.txt` · 152 lines · Aligned (`口笼山隧道`, `草野俊太郎`, `神盾与西尔维娅`, `空木摇介`, `生首怨咒郎`, `蓝川`, `摇介`, `洋馆`, `神隐`) · Verified (`11 s01 OK: 152 058506 058660`) · Runtime check pending.
+2026-12-30 · `11_虚飾の籠/s02.txt` · 162 lines · Aligned (`蓝川`, `LTL`, `洋馆`, `草野俊太郎`, `生首老师`, `拓都`, `摇介`, `野泽朝美`, `朝美`, `盐原莉那`, `莉那`) · Verified (`11 s02 OK: 162 058661 058827`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
