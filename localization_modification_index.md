@@ -374,5 +374,6 @@
 2026-12-30 · `16_短篇集02/s13.txt` · 96 lines · Aligned (`常叶`, `洋馆`, `纱绫`, `宗孝`, `粉红黑暗`, `丽大人`) · Verified (`16 s13 OK: 96 067478 067575`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s14.txt` · 160 lines · Aligned (`江田荣路`, `圆町`, `常叶`, `洋馆`, `冴木`, `冴木丽`, `弥生`, `若松`, `纱绫`, `美月`, `慈稳`, `奈都子`, `伊宗`) · Verified (`16 s14 OK: 160 067576 067735`) · Runtime check pending.
 2026-12-30 · `16_短篇集02/s15.txt` · 164 lines · Aligned (`由纪`, `洋馆`, `冴木丽`, `丽大人`, `拓都`, `冴木`, `花凛`, `宿舍守则`) · Verified (`16 s15 OK: 164 067736 067901`) · Runtime check pending.
+2026-12-30 · `16_短篇集02/s16.txt` · 87 lines · Aligned (`由纪`, `洋馆`, `花凛`, `枫`, `丽大人`, `二之宫`, `冴木`, `冴木丽`, `拓都`) · Verified (`16 s16 OK: 87 067902 067992`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
