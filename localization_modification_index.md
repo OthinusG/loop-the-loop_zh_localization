@@ -213,5 +213,6 @@
 2026-12-30 · `08_幽明の宴/s31.txt` · 141 lines · Aligned (`一马`, `拓都`, `虎汰朗`, `芽生`, `LTL`, `研太`, `梓`, `珠璃`, `巴`, `凛花`, `飒乐`, `园山`, `晴哉`, `鸫`, `大吾`, `龙雅`, `麻世`, `玲爱`, `露卡`, `噩梦之祭品`, `朱希`, `香奈`) · Verified (`08 s31 OK: 141 043946 044090`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s32.txt` · 219 lines · Aligned (`虎汰朗`, `芽生`, `拓都`, `一马`, `坂口`, `飒乐`, `凛花`, `研太`, `鸫`, `梓`, `巴`, `结川村`, `晴哉`, `珠璃`, `麻世`, `玲爱`, `大吾`, `兰`, `骏`, `龙雅`, `隼人`, `陆`, `文吾`, `LTL`) · Verified (`08 s32 OK: 219 044091 044310`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s33.txt` · 256 lines · Aligned (`拓都`, `珠璃`, `虎汰朗`, `凛花`, `蓝川`, `冴木`, `水晶`, `朝户`, `LTL`, `捩花学园`, `泷泽`, `飒乐`, `晴哉`, `一马`, `鸫`, `梓`, `大吾`, `巴`, `研太`, `坂口`) · Verified (`08 s33 OK: 256 044311 044573`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s34.txt` · 145 lines · Aligned (`鸫`, `巴`, `拓都`, `虎汰朗`, `龙雅`, `五十岚`, `泷泽`, `园山`, `飒乐`, `麻世`, `LTL`, `梓`, `研太`, `一马`, `芽生`, `凛花`, `泉`, `弘兼`) · Verified (`08 s34 OK: 145 044574 044721`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
