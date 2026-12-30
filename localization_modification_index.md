@@ -303,5 +303,6 @@
 2026-12-30 · `11_虚飾の籠/s07.txt` · 194 lines · Aligned (`拓都`, `摇介`, `朝美`, `莉那`, `品川`, `日光`, `成田`, `浅草`, `长崎`, `伊势`, `洋馆`, `LTL`) · Verified (`11 s07 OK: 194 059429 059626`) · Runtime check pending.
 2026-12-30 · `11_虚飾の籠/s08.txt` · 139 lines · Aligned (`朝美`, `拓都`, `摇介`, `莉那`, `LTL`, `品川`, `日光`, `成田`, `浅草`) · Verified (`11 s08 OK: 139 059627 059770`) · Runtime check pending.
 2026-12-30 · `11_虚飾の籠/s09.txt` · 238 lines · Aligned (`朝美`, `盐原莉那`, `莉那`, `亮太`, `雄大`, `白滨里奈`, `里奈`, `朴素莉那`, `野泽朝美`, `拓都`, `摇介`, `LTL`) · Verified (`11 s09 OK: 238 059772 060019`) · Runtime check pending.
+2026-12-30 · `11_虚飾の籠/s10.txt` · 67 lines · Aligned (`拓都`, `里奈`, `朝美`, `摇介`, `LTL`, `草野俊太郎`) · Verified (`11 s10 OK: 67 060021 060089`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
