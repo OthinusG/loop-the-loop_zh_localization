@@ -347,5 +347,6 @@
 2026-12-30 · `15_短篇集01/s10.txt` · 105 lines · Aligned (`凯`, `丽`, `花凛`, `拓都`, `冴木`, `彩`, `洋馆`, `冴游`, `草野`, `织泽`, `十六夜蟋蟀`) · Verified (`15 s10 OK: 105 064217 064323`) · Runtime check pending.
 2026-12-30 · `15_短篇集01/s11.txt` · 125 lines · Aligned (`冴木`, `绘理香`, `凯`, `丽大人`, `洋馆`, `丽`, `流花`, `彩`, `高崎`, `拓都`, `枫`, `花凛`, `由纪`, `阿秋`, `杰伊`, `冴游`) · Verified (`15 s11 OK: 125 064324 064449`) · Runtime check pending.
 2026-12-30 · `15_短篇集01/s12.txt` · 288 lines · Aligned (`嵩村流花`, `绘理香`, `流花`, `凯`, `洋馆`, `冴木`, `丽`, `杰伊`, `拓都`, `彩`, `狩野朱希`, `花凛`, `阿秋`, `由纪`) · Verified (`15 s12 OK: 288 064450 064741`) · Runtime check pending.
+2026-12-30 · `15_短篇集01/s13.txt` · 63 lines · Aligned (`流花`, `拓都`, `洋馆`, `冴木`, `枫`, `由纪`, `杰伊`, `绘理香`, `凯`, `丽`, `荒川丽`) · Verified (`15 s13 OK: 63 064742 064804`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
