@@ -272,5 +272,6 @@
 2026-12-30 · `10_白昼夢の墓/s13.txt` · 127 lines · Aligned (`米哈伊尔`, `招杜罗`, `珊底罗`, `宫毗罗`, `阿你罗`, `久我家`, `式鬼`, `迷企罗`, `英彦`, `柚`, `雪彦`, `安底罗`, `佐助`, `守屋`) · Verified (`10 s13 OK: 127 054387 054519`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s14.txt` · 139 lines · Aligned (`真壁`, `冴木丽`, `米哈伊尔`, `毛利`, `久我家`, `虎汰朗`, `冴木`, `丽`, `花凛`, `摩虎罗`, `守屋`, `喜多郎`, `宫毗罗`, `阿你罗`, `式鬼`, `千鹤`, `英彦`) · Verified (`10 s14 OK: 139 054520 054660`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s15.txt` · 91 lines · Aligned (`冴木`, `丽`, `虎汰朗`, `毛利`, `真壁`, `守屋`, `摩虎罗`, `I.D.E.A.`, `伐折罗`, `毗羯罗`, `喜多郎`, `久我家`, `花凛`, `咲斗`, `冴木丽`, `米哈伊尔`, `一歩`) · Verified (`10 s15 OK: 91 054661 054756`) · Runtime check pending.
+2026-12-30 · `10_白昼夢の墓/s16.txt` · 143 lines · Aligned (`招杜罗`, `波夷罗`, `谦信`, `式鬼`, `久我家`, `英彦`, `迷企罗`, `彼得`, `米哈伊尔`, `真壁`, `久我千代`, `婆婆大人`, `伽代`, `柚`, `安底罗`) · Verified (`10 s16 OK: 143 054757 054902`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
