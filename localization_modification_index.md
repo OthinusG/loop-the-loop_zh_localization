@@ -327,5 +327,6 @@
 2026-12-30 · `13_もしもレミが女の子だったら/s06.txt` · 89 lines · Aligned (`丽`, `LTL`, `冴木`, `洋馆`, `杰伊`, `流花`, `凯`, `高崎`, `绘理香`, `狩野`) · Verified (`13 s06 OK: 89 062245 062335`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s07.txt` · 20 lines · Aligned (`丽`, `洋馆`, `LTL`, `饱食之馆`) · Verified (`13 s07 OK: 20 062336 062355`) · Runtime check pending.
 2026-12-30 · `14_積み木の塔/s00.txt` · 64 lines · Aligned (`积木之塔`, `冴木`, `花凛`, `拓都`, `枫`, `由纪`, `凯`, `洋馆`, `柳本`, `丽大人`) · Verified (`14 s00 OK: 64 062356 062419`) · Runtime check pending.
+2026-12-30 · `14_積み木の塔/s01.txt` · 45 lines · Aligned (`积木之塔`, `冴游`, `凯`, `阿秋`, `洋馆`, `拓都`, `花凛`, `流花`, `绘理香`, `丽`, `由纪`, `丽大人`) · Verified (`14 s01 OK: 45 062420 062464`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
