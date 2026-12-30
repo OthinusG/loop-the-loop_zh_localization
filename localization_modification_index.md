@@ -164,5 +164,6 @@
 2026-12-29 · `07_石牢の姫/s26.txt` · 247 lines · Aligned (`守屋`, `幸司`, `琴音`, `优爱`, `千春`, `寅彦`, `骏`, `龙雅`, `虎汰朗`, `文吾`, `端境`, `园山`, `晴哉`, `飒乐`, `美羽`, `匣之炎`, `美智`, `泉`, `凛花`) · Verified (`OK: 07_石牢の姫/s26.txt 247`) · Runtime check pending.
 2026-12-29 · `07_石牢の姫/s27.txt` · 285 lines · Aligned (`幸司`, `文吾`, `千春`, `虎汰朗`, `龙雅`, `飒乐`, `美羽`, `琴音`, `守屋`, `优爱`, `凛花`, `骏`, `美智`, `晴哉`, `松本`, `LTL`, `端境`, `茂木铁哉`, `阿铁`, `主人`, `园山`, `五十岚`, `匣`, `守屋林`, `真梨寅彦`, `寅彦`, `泉`) · Verified (`OK: 07_石牢の姫/s27.txt 285`) · Runtime check pending.
 2026-12-30 · `07_石牢の姫/s28.txt` · 122 lines · Aligned (`I.D.E.A.`, `红莲`, `冴木`, `拓都`, `克拉斯特`, `杨`, `珠璃`, `下村`, `金山葵`, `朝户珠璃`, `冴木丽`, `小幸`, `真壁`, `久我家`, `蓝川`) · Verified (`OK: 07_石牢の姫/s28.txt 122`) · Runtime check pending.
+2026-12-30 · `07_石牢の姫/s29.txt` · 194 lines · Aligned (`拓都`, `久我家`, `安底罗`, `伐折罗`, `蓝川`, `守屋`, `久我水晶`, `水晶`, `毗羯罗`, `迷企罗`, `真壁`, `珠璃`, `朝户家`, `红莲`) · Verified (`OK: 07_石牢の姫/s29.txt 194`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
