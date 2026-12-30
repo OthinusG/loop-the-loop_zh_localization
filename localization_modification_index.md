@@ -319,5 +319,6 @@
 2026-12-30 · `12_藝術家の庭ep.0/s07.txt` · 72 lines · Aligned (`LTL`, `洋馆`, `阿秋`, `染水`, `彩`, `雫`, `狩野`, `杉山`, `丽`, `拓都`, `冴木`, `千纱`, `蓝川拓都`) · Verified (`12 s07 OK: 72 060945 061021`) · Runtime check pending.
 2026-12-30 · `12_藝術家の庭ep.0/s08.txt` · 128 lines · Aligned (`拓都`, `翔`, `蓝川拓都`, `宝条翔`, `庭园`, `阿秋`, `坂口修司`, `修司`, `冴木`, `LTL`, `漩涡`) · Verified (`12 s08 OK: 128 061022 061151`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s00.txt` · 192 lines · Aligned (`丽`, `冴木丽`, `丽大人`, `洋馆`, `花凛`, `拓都`, `彩`, `黑岩`, `藤崎花凛`, `荒川丽`, `蓝川拓都`, `绘理香`, `流花`, `凯`, `柳本凯`, `嵩村流花`, `清圆学园`, `圆町`) · Verified (`13 s00 OK: 192 061152 061347`) · Runtime check pending.
+2026-12-30 · `13_もしもレミが女の子だったら/s01.txt` · 146 lines · Aligned (`由纪`, `洋馆`, `花凛`, `丽`, `织泽优姬`, `二之宫枫`, `枫`, `拓都`, `冴游`, `冴木`, `凯`, `流花`, `绘理香`, `克蕾雅`, `杰伊`) · Verified (`13 s01 OK: 146 061348 061496`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
