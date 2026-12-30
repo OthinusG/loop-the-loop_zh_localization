@@ -278,5 +278,6 @@
 2026-12-30 · `10_白昼夢の墓/s19.txt` · 153 lines · Aligned (`守屋`, `真壁`, `冴木`, `朝户喜多郎`, `虎汰朗`, `花凛`, `喜多郎`, `LTL`, `彼得`, `拓都`, `文吾`, `海野`, `克拉斯特`, `久我家`, `蓝川`, `I.D.E.A.`, `迫间`, `杉山`, `回生市`, `高田宪助`, `高田`, `波夷罗`, `梓`, `毗羯罗`, `因陀罗`, `真达罗`, `丽`, `伐折罗`, `荒鬼四谛`) · Verified (`10 s19 OK: 153 055207 055364`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s20.txt` · 170 lines · Aligned (`守屋`, `虎汰朗`, `彼得`, `LTL`, `冴木`, `文吾`, `花凛`, `丽`, `荒鬼四谛`, `狩野`, `毗羯罗`, `朱希`, `拓都`, `高田`, `蓝川`, `伽代`, `真壁`, `波夷罗`, `伐折罗`) · Verified (`10 s20 OK: 170 055365 055543`) · Runtime check pending.
 2026-12-30 · `10_白昼夢の墓/s21.txt` · 243 lines · Aligned (`拓都`, `高田`, `蓝川`, `守屋`, `冴木`, `花凛`, `丽`, `虎汰朗`, `文悟`, `荒鬼四谛`, `LTL`, `彼得`, `狩野`, `I.D.E.A.`, `摩虎罗`, `水晶`, `杉山`, `朱希`) · Verified (`10 s21 OK: 243 055544 055795`) · Runtime check pending.
+2026-12-30 · `10_白昼夢の墓/s22.txt` · 228 lines · Aligned (`丽`, `花凛`, `冴木`, `拓都`, `虎汰朗`, `文悟`, `高田`, `蓝川`, `守屋`, `遗恨之核`, `诺里先生`, `诺里助`, `榊翔大`, `翔大`, `柊友香`, `友香`, `桧叶凉`, `凉`, `白樫诚也`, `诚也`, `彼得`) · Verified (`10 s22 OK: 228 055797 056031`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
