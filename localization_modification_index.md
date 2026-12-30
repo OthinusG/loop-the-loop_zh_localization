@@ -222,5 +222,7 @@
 2026-12-30 · `08_幽明の宴/s40.txt` · 86 lines · Aligned (`冴木`, `下村`, `琴音`, `克莱尔`, `LTL`, `木田原鸫`, `梓`, `圆山研太`, `朝户喜多郎`, `珠璃`, `拓都`, `红莲`, `真壁`, `久我一族`) · Verified (`08 s40 OK: 86 045804 045893`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s41.txt` · 158 lines · Aligned (`回生市`, `虎汰朗`, `龙雅`, `骏`, `泉`, `飒乐`, `凛花`, `L成员`, `LTL`, `晴哉`, `冴木`, `芽生`, `遥`, `兰`, `隼人`, `泷泽`, `朝松`, `美羽`, `拓都`, `红莲`, `守屋`, `东野`, `噩梦之祭品`, `梓`, `破断结界`, `蓝川`, `水晶`, `久我一族`, `圆町`, `丽`, `齿轮之岛`, `幽明之宴`) · Verified (`08 FULL OK: 42 files`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s00.txt` · 240 lines · Aligned (`幽明之宴`, `虎汰朗`, `L成员`, `五十岚`, `松本`, `朝松`, `龙雅`, `草野`, `骏`, `拓都`, `晴哉`, `飒乐`, `凛花`, `珠璃`, `下村`, `人生双陆`, `琴音`, `冴木`, `芽生`, `遥`, `结川村`, `兰`, `巴`, `大吾`, `泷泽`, `隼人`, `海野`, `I.D.E.A.`, `LTL`, `虎彦`) · Verified (`09 s00 OK: 240 046054 046299`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s01.txt` · 174 lines · Aligned (`拓都`, `东野`, `草野`, `冴木丽`, `文吾`, `红莲`, `结川村`, `蓝川`, `水晶`, `久我家`, `丽`, `LTL`, `遥`, `龙雅`, `虎汰朗`, `花凛`, `克拉斯特`, `小林`) · Verified (`09 s01 OK: 174 046300 046476`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s02.txt` · 70 lines · Aligned (`冴木`, `下村`, `珠璃`, `朝户喜多郎`, `大会`, `真壁`, `真壁煌贵`, `朝户家`, `久我家`, `夏子`, `一草`, `正树`, `馆`, `露卡`, `朱希`, `杉山`, `琴音`, `LTL`, `SPV`) · Verified (`09 s02 OK: 70 046477 046546`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
