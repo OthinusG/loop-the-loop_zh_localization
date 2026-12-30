@@ -225,5 +225,6 @@
 2026-12-30 · `09_歯車の島/s01.txt` · 174 lines · Aligned (`拓都`, `东野`, `草野`, `冴木丽`, `文吾`, `红莲`, `结川村`, `蓝川`, `水晶`, `久我家`, `丽`, `LTL`, `遥`, `龙雅`, `虎汰朗`, `花凛`, `克拉斯特`, `小林`) · Verified (`09 s01 OK: 174 046300 046476`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s02.txt` · 70 lines · Aligned (`冴木`, `下村`, `珠璃`, `朝户喜多郎`, `大会`, `真壁`, `真壁煌贵`, `朝户家`, `久我家`, `夏子`, `一草`, `正树`, `馆`, `露卡`, `朱希`, `杉山`, `琴音`, `LTL`, `SPV`) · Verified (`09 s02 OK: 70 046477 046546`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s03.txt` · 163 lines · Aligned (`久我家`, `式鬼`, `摩虎罗`, `伐折罗`, `因陀罗`, `冴木`, `朝户喜多郎`, `久我一族`, `朝户家`, `水晶`, `波夷罗`, `真达罗`, `安底罗`, `迷企罗`, `宫毗罗`, `阿你罗`, `伽代`, `毗羯罗`, `百地`, `珊底罗`, `招杜罗`, `婆婆大人`, `久我千代`, `守屋`, `蓝川`, `红莲`, `拓都`) · Verified (`09 s03 OK: 163 046547 046714`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s04.txt` · 176 lines · Aligned (`虎汰朗`, `飒乐`, `凛花`, `美羽`, `L成员`, `骏`, `守屋`, `冴木`, `晴哉`, `龙雅`, `五十岚`, `园山`, `芽生`, `I.D.E.A.`, `遥`, `兰`, `下村`, `海野`, `废矿`, `LTL`, `松本`, `破断结界`, `蓝川`, `草野`, `结川村`, `齿轮之岛`, `荒川零弥`, `拓都`, `丽`, `馆`) · Verified (`09 s04 OK: 176 046715 046891`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
