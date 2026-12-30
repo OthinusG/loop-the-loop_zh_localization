@@ -177,5 +177,6 @@
 2026-12-30 · `07_石牢の姫/s39.txt` · 149 lines · Aligned (`龙雅`, `虎汰朗`, `骏`, `产灵`, `守屋`, `安底罗`, `破断结界`, `LTL`, `伐折罗`, `朝户家`, `水晶`, `五十岚`) · Verified (`OK: 07_石牢の姫/s39.txt 149`) · Runtime check pending.
 2026-12-30 · `07_石牢の姫/s40.txt` · 128 lines · Aligned (`飒乐`, `久我家`, `美羽`, `凛花`, `幸司`, `守屋`, `产灵`, `伐折罗`, `虎汰朗`, `拓都`, `水晶`, `LTL`, `红莲`, `珠璃`) · Verified (`OK: 07_石牢の姫/s40.txt 128`) · Runtime check pending.
 2026-12-30 · `07_石牢の姫/s41.txt` · 266 lines · Aligned (`伐折罗`, `虎汰朗`, `拓都`, `红莲`, `守屋`, `琴音`, `飒乐`, `凛花`, `美羽`, `水晶`, `安底罗`, `龙雅`, `珠璃`, `破断结界`, `蓝川`, `幸司`, `朝户家`, `久我家`, `LTL`, `朝松`, `五十岚`) · Verified (`OK: 07_石牢の姫/s41.txt 266`) · Runtime check pending.
+2026-12-30 · `07_石牢の姫/s42.txt` · 183 lines · Aligned (`守屋`, `水晶`, `珠璃`, `安底罗`, `伐折罗`, `虎汰朗`, `蓝川`, `破断结界`, `久我家`, `骏`, `红莲`, `冴木`, `回生市`, `LTL`, `拓都`, `龙雅`, `凛花`, `飒乐`, `晴哉`, `美羽`, `下村`, `守屋林`, `琴音`, `寅彦`, `幸司`, `五十岚`, `海野`, `久我守屋`, `朝户珠璃`) · Verified (`OK: 07_石牢の姫/s42.txt 183`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
