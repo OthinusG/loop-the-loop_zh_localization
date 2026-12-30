@@ -323,5 +323,6 @@
 2026-12-30 · `13_もしもレミが女の子だったら/s02.txt` · 183 lines · Aligned (`由纪`, `丽`, `杰伊`, `高崎次郎`, `花凛`, `流花`, `绘理香`, `冴游`, `黑岩文`, `彩`, `草野俊太郎`, `神盾与西尔维娅`, `神西`, `冴木`, `狩野朱希`, `凯`, `拓都`, `枫`) · Verified (`13 s02 OK: 183 061497 061687`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s03.txt` · 170 lines · Aligned (`丽`, `花凛`, `流花`, `绘理香`, `凯`, `由纪`, `枫`, `拓都`, `彩`, `冴木`, `狩野`, `杰伊`) · Verified (`13 s03 OK: 170 061688 061868`) · Runtime check pending.
 2026-12-30 · `13_もしもレミが女の子だったら/s04.txt` · 231 lines · Aligned (`丽`, `花凛`, `枫`, `拓都`, `流花`, `冴木`, `冴木丽`, `绘理香`, `彩`, `狩野`) · Verified (`13 s04 OK: 231 061869 062107`) · Runtime check pending.
+2026-12-30 · `13_もしもレミが女の子だったら/s05.txt` · 133 lines · Aligned (`丽`, `绘理香`, `拓都`, `冴木`, `枫`, `花凛`, `丽大人`, `二之宫`, `凯`, `冴游`, `流花`, `狩野`) · Verified (`13 s05 OK: 133 062108 062243`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
