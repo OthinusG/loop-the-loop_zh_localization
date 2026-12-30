@@ -248,5 +248,7 @@
 2026-12-30 · `09_歯車の島/s24.txt` · 169 lines · Aligned (`绵引`, `尚树`, `翼`, `麻友理`, `丽`, `商崎`, `虎汰朗`, `龙雅`, `LTL`, `海野`, `魔像`, `拓都`, `高志`) · Verified (`09 s24 OK: 169 050703 050876`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s25.txt` · 252 lines · Aligned (`麻友理`, `虎汰朗`, `龙雅`, `高志`, `丽`, `露卡`, `LTL`, `海野`, `产灵`, `伊差`, `废矿`, `珠璃`, `拓都`, `水晶`, `文吾`, `真世`, `商崎`, `翼`, `守屋`, `摩虎罗`) · Verified (`09 s25 OK: 252 050878 051133`) · Runtime check pending.
 2026-12-30 · `09_歯車の島/s26.txt` · 194 lines · Aligned (`摩虎罗`, `虎汰朗`, `LTL`, `守屋`, `I.D.E.A.`, `式鬼`, `破断结界`, `伽代`, `蓝川`, `高志`, `丽`, `产灵`, `伊差`, `久我诚实`, `齿轮之岛`, `伐折罗`, `安底罗`, `隼人`, `龙雅`, `魔像`, `海野`) · Verified (`09 s26 OK: 194 051134 051330`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s27.txt` · 184 lines · Aligned (`摩虎罗`, `丽`, `虎汰朗`, `龙雅`, `高志`, `LTL`, `遥`, `拓都`, `露卡`, `庭`, `麻友理`, `琴音`, `珠璃`, `虎彦`, `米奇`, `梓`, `松本`, `齿轮之岛`, `园山`, `白桦虹助`, `魔像`, `久我家`, `忍者`, `隼人`, `芽生`) · Verified (`09 s27 OK: 184 051331 051517`) · Runtime check pending.
+2026-12-30 · `09_歯車の島/s28.txt` · 154 lines · Aligned (`丽`, `虎汰朗`, `龙雅`, `LTL`, `试炼之间`, `五十岚`, `梓`, `空中庭园`, `白桦虹助`, `白桦止水`) · Verified (`09 s28 OK: 154 051518 051674`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
