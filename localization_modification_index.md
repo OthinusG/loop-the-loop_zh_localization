@@ -188,5 +188,6 @@
 2026-12-30 · `08_幽明の宴/s06.txt` · 145 lines · Aligned (`桐子`, `拓都`, `蓝川桐子`, `圆町`, `草野俊太郎`, `红莲`, `蓝川`, `狩野朱希`, `LTL`, `虎汰朗`, `龙雅`, `I.D.E.A.`, `琴音`, `幸司`, `冴木`, `克莱尔`, `凯`, `苏茜`, `胡萝卜重拳`, `下村`, `迫间`, `船`) · Verified (`OK: 08_幽明の宴/s06.txt 145`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s07.txt` · 190 lines · Aligned (`久我一族`, `守屋`, `久我水晶`, `久我伽代`, `胡萝卜重拳`, `琴音`, `式鬼`, `伐折罗`, `安底罗`, `波夷罗`, `摩虎罗`, `梅之间`, `LTL`, `骏`, `破断结界`, `虎汰朗`, `珊底罗`, `朝户家`, `迷企罗`, `珠璃`, `蓝川拓都`, `胡萝卜踢击`) · Verified (`OK: 08_幽明の宴/s07.txt 190`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s08.txt` · 198 lines · Aligned (`虎汰朗`, `龙雅`, `骏`, `晴哉`, `飒乐`, `凛花`, `草野老师`, `拓都`, `结川村`, `嗯野嗯太郎`, `克拉斯特`, `红莲`, `杨`, `小林`, `LTL`, `藤堂红莲`, `代沢建设`, `芽生`, `守屋`, `守屋林`, `佳苗`, `瞳`, `美羽`, `琴音`, `下村`) · Verified (`OK: 08_幽明の宴/s08.txt 198`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s09.txt` · 78 lines · Aligned (`琴音`, `克莱尔`, `下村`) · Verified (`OK: 08_幽明の宴/s09.txt 78`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
