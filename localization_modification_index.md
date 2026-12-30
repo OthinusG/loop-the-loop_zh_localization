@@ -317,5 +317,6 @@
 2026-12-30 · `12_藝術家の庭ep.0/s05.txt` · 53 lines · Aligned (`流花`, `阿秋`, `花凛`, `嵩村流花`, `洋馆`, `冴木`, `拓都`, `蓝川拓都`, `杰伊`, `彩`, `狩野朱希`, `杉山`) · Verified (`12 s05 OK: 53 060834 060886`) · Runtime check pending.
 2026-12-30 · `12_藝術家の庭ep.0/s06.txt` · 54 lines · Aligned (`狩野朱希`, `庭园`, `LTL`, `拓都`, `阿秋`, `洋馆`, `冴木`, `杉山`, `花凛`, `枫`, `织泽锐人`, `由纪`) · Verified (`12 s06 OK: 54 060887 060944`) · Runtime check pending.
 2026-12-30 · `12_藝術家の庭ep.0/s07.txt` · 72 lines · Aligned (`LTL`, `洋馆`, `阿秋`, `染水`, `彩`, `雫`, `狩野`, `杉山`, `丽`, `拓都`, `冴木`, `千纱`, `蓝川拓都`) · Verified (`12 s07 OK: 72 060945 061021`) · Runtime check pending.
+2026-12-30 · `12_藝術家の庭ep.0/s08.txt` · 128 lines · Aligned (`拓都`, `翔`, `蓝川拓都`, `宝条翔`, `庭园`, `阿秋`, `坂口修司`, `修司`, `冴木`, `LTL`, `漩涡`) · Verified (`12 s08 OK: 128 061022 061151`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
