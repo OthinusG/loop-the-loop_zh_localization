@@ -182,5 +182,6 @@
 2026-12-30 · `08_幽明の宴/s00.txt` · 155 lines · Aligned (`LTL`, `虎汰朗`, `骏`, `冴木`, `守屋`, `五十岚`, `朝户家`, `久我一族`, `拓都`, `回生市`, `下村`, `冈嶋`, `琴音`, `陆`, `露卡`, `江田`, `红莲`, `藤堂`, `久我守屋`, `蓝川`, `文吾`, `迫间`, `圆町连续失踪事件`, `馆`, `漩涡`, `庭院`) · Verified (`OK: 08_幽明の宴/s00.txt 155`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s01.txt` · 148 lines · Aligned (`草野老师`, `下村`, `虎汰朗`, `龙雅`, `拓都`, `遥老师`, `克拉斯特`, `小林`, `红莲`, `蓝川`, `冴木`, `枫`) · Verified (`OK: 08_幽明の宴/s01.txt 148`) · Runtime check pending.
 2026-12-30 · `08_幽明の宴/s02.txt` · 132 lines · Aligned (`龙雅`, `虎汰朗`, `骏`, `拓都`, `晴哉`, `凛花`, `园山`, `飒乐`, `L成员`, `LTL`, `寅彦`, `美智`, `五十岚`, `泉`, `朝松`) · Verified (`OK: 08_幽明の宴/s02.txt 132`) · Runtime check pending.
+2026-12-30 · `08_幽明の宴/s03.txt` · 128 lines · Aligned (`拓都`, `冴木`, `红莲`, `珠璃`, `克拉斯特`, `小林`, `杨`, `蓝川`, `狩野朱希`, `陆`, `馆`, `真壁`, `朝户喜多郎`, `理事会`, `破断结界`, `LTL`, `久我一族`, `虎汰朗`) · Verified (`OK: 08_幽明の宴/s03.txt 128`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
