@@ -442,6 +442,7 @@
 2027-01-01 · `19_短篇集05/s10.txt` · 93 lines · Aligned (`丽`, `柴多千咲`, `枫`, `染水`, `崎人`, `由纪`, `蓝川拓都`, `丽大人`, `冴木`, `庭园`, `织泽`) · Verified (`19 s10 OK: 93 077305 077397`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s11.txt` · 124 lines · Aligned (`I.D.E.A.`, `雫`, `荒川`, `丽君`, `下村`, `染水澄流`, `安孙子`, `冴木`, `陆`, `绘理香`, `由纪`) · Verified (`19 s11 OK: 124 077398 077524`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s12.txt` · 99 lines · Aligned (`庭园`, `丽大人`, `安孙子`, `陆`, `冴木`, `花凛`, `冴木丽`, `小陆`, `藤崎`, `千咲酱`) · Verified (`19 s12 OK: 99 077525 077624`) · Runtime check pending.
+2027-01-01 · `19_短篇集05/s13.txt` · 143 lines · Aligned (`庭园`, `由纪`, `花凛`, `巽屋`, `崎蒂`, `织泽优姬`, `小川`, `彩`, `黑岩文`, `草野俊太郎`) · Verified (`19 s13 OK: 143 077625 077769`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
