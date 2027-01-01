@@ -456,6 +456,7 @@
 2027-01-01 · `20_短篇集06/s00.txt` · 99 lines · Aligned (`拓都`, `洋馆`, `圆町`, `东野`, `草野`, `冴木`, `LTL`, `G县`, `回生市`, `I.D.E.A.`) · Verified (`20 s00 OK: 99 079062 079162`) · Runtime check pending.
 2027-01-01 · `20_短篇集06/s01.txt` · 114 lines · Aligned (`圆町`, `回生市`, `拓都`, `东野`, `冴木`, `西村太一`, `文凤社`, `草野俊太郎`, `久我守屋`, `破断结界`, `LTL`, `冴木丽`, `噩梦的祭品`, `虎太郎`, `I.D.E.A.`, `陆`, `蓝川`) · Verified (`20 s01 OK: 114 079163 079279`) · Runtime check pending.
 2027-01-01 · `20_短篇集06/s02.txt` · 100 lines · Aligned (`凛花`, `瞳`, `Y医院`, `佳苗`, `典夫`, `涉`, `冴木`, `拓都`, `弘兼晴哉`) · Verified (`20 s02 OK: 100 079280 079380`) · Runtime check pending.
+2027-01-01 · `20_短篇集06/s03.txt` · 128 lines · Aligned (`松本凛花`, `广津佳苗`, `宇野瞳`, `Pink Dark`, `模上`, `樗泽`, `路人甲`, `Y医院`) · Verified (`20 s03 OK: 128 079381 079510`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
