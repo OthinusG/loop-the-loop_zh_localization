@@ -407,5 +407,6 @@
 2027-01-01 · `17_短篇集03/s22.txt` · 156 lines · Aligned (`杰伊`, `cRanky`, `伊宗`, `冴木`, `秃头长发`, `卤素`, `由纪`) · Verified (`17 s22 OK: 156 072818 072976`) · Runtime check pending.
 2027-01-01 · `17_短篇集03/s23.txt` · 105 lines · Aligned (`丽`, `彩`, `雫`, `由纪`, `冴木`, `杰伊`, `水手J`, `怪人A`) · Verified (`17 s23 OK: 105 072977 073083`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s00.txt` · 112 lines · Aligned (`阿秋`, `冴木`, `丽大人`, `狩野`, `藤崎`, `拓都`, `花凛`, `枫`, `凯`, `由纪`, `洋馆`, `宿舍守则`, `杰伊`) · Verified (`18 s00 OK: 112 073084 073205`) · Runtime check pending.
+2027-01-01 · `18_短篇集04/s01.txt` · 207 lines · Aligned (`阿秋`, `流花`, `洋馆`, `冴木`, `拓都`, `花凛`, `枫`, `凯`, `狩野`, `宿舍守则`, `丽大人`, `嵩村`, `藤崎`, `由纪`, `克蕾雅`, `柳本`) · Verified (`18 s01 OK: 207 073206 073419`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
