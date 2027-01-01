@@ -423,5 +423,6 @@
 2027-01-01 · `18_短篇集04/s14.txt` · 68 lines · Aligned (`雫`, `下村`, `丽`, `冴木`) · Verified (`18 s14 OK: 68 074969 075038`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s15.txt` · 89 lines · Aligned (`雫`, `丽`, `荒川`, `彩`, `克蕾雅`, `下村`, `冴木零`, `夏子`) · Verified (`18 s15 OK: 89 075039 075129`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s16.txt` · 134 lines · Aligned (`杰伊`, `二之宫`, `冴木`, `洋馆`, `nice catch`, `高崎`, `拓都`, `蓝川`, `陆`, `雫`) · Verified (`18 s16 OK: 134 075130 075265`) · Runtime check pending.
+2027-01-01 · `18_短篇集04/s17.txt` · 109 lines · Aligned (`苏茜`, `小古`, `意地汁`, `克蕾雅`, `神盾`, `西尔维娅`, `冴木零`, `柳本`, `约瑟`) · Verified (`18 s17 OK: 109 075266 075375`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
