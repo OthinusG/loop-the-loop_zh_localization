@@ -430,6 +430,7 @@
 2027-01-01 · `18_短篇集04/s21.txt` · 343 lines · Aligned (`冴游`, `UNO`, `丽`, `夏子`, `沙也`, `时羽`, `弥生`, `江田`, `拓都`, `冴木`, `流花`, `阿秋`, `花凛`, `绘理香`, `凯`, `逸草`, `正木`, `若松`, `宗隆`, `志温`, `由纪`, `枫`, `美月`, `杰伊`, `彩`, `丽大人`) · Verified (`18 s21 OK: 343 075725 076072`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s22.txt` · 269 lines · Aligned (`洋馆`, `丽`, `凯`, `冴木`, `绘理香`, `由纪`, `宗隆`, `志温`, `杰伊`, `3ON3`, `冴游`, `流花`, `阿秋`, `狩野`, `克蕾雅`, `Pink Dark`, `时羽`, `拓都`, `枫`, `夏子`, `逸草`, `正木`, `丽大人`) · Verified (`18 s22 OK: 269 076073 076346`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s00.txt` · 123 lines · Aligned (`拓都`, `冴木`, `千咲`, `LTL`, `阿秋`, `庭园`, `四谛`, `新鬼四谛`, `you`, `洋馆`, `古池`, `木户`, `杉山`, `猿野森道`, `金山葵`, `克拉伦斯`, `戈里舍夫`, `狩野`) · Verified (`19 s00 OK: 123 076427 076550`) · Runtime check pending.
+2027-01-01 · `19_短篇集05/s01.txt` · 82 lines · Aligned (`冴木丽`, `柴多千咲`, `庭园`, `拓都`, `阿秋`, `金山`, `杉山`, `新鬼四谛`, `猿野森道`, `古池香次郎`, `LTL`, `蓝川拓都`) · Verified (`19 s01 OK: 82 076551 076635`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
