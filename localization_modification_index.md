@@ -438,6 +438,7 @@
 2027-01-01 · `19_短篇集05/s06.txt` · 70 lines · Aligned (`二之宫家`, `铁干`, `晶子`, `枫`, `庭园`, `LTL`, `中河原`, `宝条`, `蓝川`, `升`, `千代子`) · Verified (`19 s06 OK: 70 076962 077033`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s07.txt` · 81 lines · Aligned (`枫`, `拓都`, `阿秋`, `狩野`, `庭园`, `升`, `藤崎`, `花凛`, `洋馆`) · Verified (`19 s07 OK: 81 077034 077115`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s08.txt` · 51 lines · Aligned (`阿秋酱`, `洋馆`, `花凛`, `由纪`, `冴木`) · Verified (`19 s08 OK: 51 077116 077168`) · Runtime check pending.
+2027-01-01 · `19_短篇集05/s09.txt` · 135 lines · Aligned (`丽`, `冴木`, `染水`, `庭园`, `下村`, `拓都`, `杰伊`, `陆`, `安孙子`, `LTL`, `高崎`, `流花`, `绘理香`, `凯`, `nice catch`) · Verified (`19 s09 OK: 135 077169 077304`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
