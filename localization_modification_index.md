@@ -445,6 +445,7 @@
 2027-01-01 · `19_短篇集05/s13.txt` · 143 lines · Aligned (`庭园`, `由纪`, `花凛`, `巽屋`, `崎蒂`, `织泽优姬`, `小川`, `彩`, `黑岩文`, `草野俊太郎`) · Verified (`19 s13 OK: 143 077625 077769`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s14.txt` · 117 lines · Aligned (`织泽家`, `丽丽`, `洋馆`, `绘理香`, `崎蒂`, `丽君`, `藤崎`, `花凛`, `冴木`, `彩`, `由纪`, `丽大人`) · Verified (`19 s14 OK: 117 077770 077888`) · Runtime check pending.
 2027-01-01 · `19_短篇集05/s15.txt` · 90 lines · Aligned (`圆町`, `花凛`, `藤崎黄菜`, `巽屋`, `织泽`, `彩`, `小古殿下`, `约瑟`, `由纪`, `庭园`, `阿秋`, `米莫莉`, `雫`, `克蕾雅`, `泽口`) · Verified (`19 s15 OK: 90 077889 077979`) · Runtime check pending.
+2027-01-01 · `19_短篇集05/s16.txt` · 86 lines · Aligned (`藤崎`, `柴多`, `织泽`, `丽大人`, `小陆`, `冴木`, `下村`, `丽君`, `千咲`, `安孙子`, `陆`, `I.D.E.A.`, `花凛`) · Verified (`19 s16 OK: 86 077980 078065`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
