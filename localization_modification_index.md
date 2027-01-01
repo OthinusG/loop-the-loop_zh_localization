@@ -427,6 +427,7 @@
 2027-01-01 · `18_短篇集04/s18.txt` · 175 lines · Aligned (`席格尔`, `花凛`, `崎蒂`, `绘理香`, `丽丽`, `由纪`, `织泽优姬`, `藤崎黄菜`, `薰子`, `圆町`) · Verified (`18 s18 OK: 175 075376 075551`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s19.txt` · 58 lines · Aligned (`I.D.E.A.`, `下村`, `丽`, `冴木`, `染水`, `拓都`, `翔`, `LTL`) · Verified (`18 s19 OK: 58 075552 075610`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s20.txt` · 112 lines · Aligned (`丽`, `花凛`, `冴木`, `织泽`, `崎蒂`, `崎人`, `萤信出版`, `织泽优姬`, `藤崎`, `雫`, `拓都`) · Verified (`18 s20 OK: 112 075611 075724`) · Runtime check pending.
+2027-01-01 · `18_短篇集04/s21.txt` · 343 lines · Aligned (`冴游`, `UNO`, `丽`, `夏子`, `沙也`, `时羽`, `弥生`, `江田`, `拓都`, `冴木`, `流花`, `阿秋`, `花凛`, `绘理香`, `凯`, `逸草`, `正木`, `若松`, `宗隆`, `志温`, `由纪`, `枫`, `美月`, `杰伊`, `彩`, `丽大人`) · Verified (`18 s21 OK: 343 075725 076072`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
