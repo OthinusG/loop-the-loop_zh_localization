@@ -458,6 +458,7 @@
 2027-01-01 · `20_短篇集06/s02.txt` · 100 lines · Aligned (`凛花`, `瞳`, `Y医院`, `佳苗`, `典夫`, `涉`, `冴木`, `拓都`, `弘兼晴哉`) · Verified (`20 s02 OK: 100 079280 079380`) · Runtime check pending.
 2027-01-01 · `20_短篇集06/s03.txt` · 128 lines · Aligned (`松本凛花`, `广津佳苗`, `宇野瞳`, `Pink Dark`, `模上`, `樗泽`, `路人甲`, `Y医院`) · Verified (`20 s03 OK: 128 079381 079510`) · Runtime check pending.
 2027-01-01 · `20_短篇集06/s04.txt` · 148 lines · Aligned (`瞳`, `佳苗`, `樗泽`, `模上`, `典夫`, `绮堂美津子`, `广津`) · Verified (`20 s04 OK: 148 079511 079665`) · Runtime check pending.
+2027-01-01 · `20_短篇集06/s05.txt` · 225 lines · Aligned (`佳苗`, `樗泽`, `模上`, `瞳`, `凛花`, `广津`, `典夫`) · Verified (`20 s05 OK: 225 079667 079907`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
