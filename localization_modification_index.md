@@ -488,6 +488,7 @@
 2027-01-02 · `21_短篇集07/s08.txt` · 116 lines · Aligned (`冴木`, `骏`, `海实`, `市高`, `冴木丽`, `洋馆`, `回生市立高中`, `泉`, `朝松`, `五十岚`) · Verified (`21 s08 OK: 116 082391 082516`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s09.txt` · 81 lines · Aligned (`虎彦`, `文吾`, `哲`, `美智`, `琴音`, `光司`, `由爱`, `千春`) · Verified (`21 s09 OK: 81 082517 082599`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s10.txt` · 197 lines · Aligned (`文吾`, `虎太郎`, `虎彦`, `美智`, `光司`, `哲`, `端境`, `弘兼`, `美羽`, `蒙德汉堡`) · Verified (`21 s10 OK: 197 082600 082807`) · Runtime check pending.
+2027-01-02 · `21_短篇集07/s11.txt` · 193 lines · Aligned (`文吾`, `光司`, `琴音`, `由爱`, `千春`, `美智`, `虎彦`, `LTL`, `噩梦的祭品`, `端境`, `Lost`) · Verified (`21 s11 OK: 193 082809 083011`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
