@@ -481,6 +481,7 @@
 2027-01-02 · `21_短篇集07/s01.txt` · 97 lines · Aligned (`纱良`, `凛花`, `遥`, `泉`, `松本`, `海实`, `市高`, `佳苗`, `LTL`, `瞳`, `人虎`) · Verified (`21 s01 OK: 97 081747 081844`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s02.txt` · 115 lines · Aligned (`纱良`, `遥`, `虎太郎`, `凌牙`, `泉`, `朝松`, `骏`, `冴木丽`, `凛花`, `五十岚`, `松本`, `瞳`, `佳苗`, `丽大人`) · Verified (`21 s02 OK: 115 081845 081964`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s03.txt` · 79 lines · Aligned (`守屋`, `LTL`, `久我家`, `回生市`, `冴木`, `破断结界`, `朝户家`, `朝松`, `冴木丽`, `虎太郎`) · Verified (`21 s03 OK: 79 081965 082046`) · Runtime check pending.
+2027-01-02 · `21_短篇集07/s04.txt` · 89 lines · Aligned (`遥`, `纱良`, `朝松`, `凌牙`, `雷米`, `荒川零弥`, `LTL`, `冴木丽`, `草野俊太郎`, `下村`, `庭园`) · Verified (`21 s04 OK: 89 082047 082137`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
