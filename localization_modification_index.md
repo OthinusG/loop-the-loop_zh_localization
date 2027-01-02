@@ -497,6 +497,7 @@
 2027-01-02 · `21_短篇集07/s19.txt` · 95 lines · Aligned (`美羽`, `弘兼家`, `圣也`, `冴木`, `LTL`, `虎太郎`, `纱良`, `凛花`, `守琳`, `凌牙`) · Verified (`21 s19 OK: 95 083850 083947`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s22.txt` · 49 lines · Aligned (`海野贤治`, `I.D.E.A.`, `打不开的房间`) · Verified (`21 s22 OK: 49 084217 084265`) · Runtime check pending.
 2027-01-02 · `21_短篇集07/s17.txt` · 219 lines · Aligned (`歌野文吾`, `Lost`, `LTL`, `由爱`, `千春`, `假面`, `光司`, `守屋`) · Verified (`21 s17 OK: 219 083508 083733`) · Runtime check pending.
+2027-01-02 · `21_短篇集07/s18.txt` · 108 lines · Aligned (`LTL`, `拓都`, `红莲`, `琴音`, `文吾`, `守屋`, `蓝川`) · Verified (`21 s18 OK: 108 083734 083849`) · Runtime check pending.
 2027-01-01 · `18_短篇集04/s23.txt` · 80 lines · Aligned (`错综之涡ep.0`, `不人气之馆`, `宝条`, `冴木`, `宗隆`, `志温`, `时羽`, `沙也`, `弥生`, `江田`, `若松`, `丽大人`, `千纱`, `染水`, `柴多`, `逸草`, `正木`, `夏子`) · Verified (`18 s23 OK: 80 076347 076426`) · Runtime check pending.
 
 For each accepted file record date, plan key, actual IDs, count, terminology decisions, reviewer evidence and round-trip/runtime status. Update the plan in the same commit.
